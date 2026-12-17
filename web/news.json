@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "updated_at": "2026-12-16T18:45:59.046Z",
+  "updated_at": "2026-12-17T00:50:07.928Z",
   "configuracion": {
     "limite_global": 60,
     "frecuencia_minutos": 60,
@@ -24,10 +24,92 @@
     "active_sources": 15,
     "successful_sources": 15,
     "collected_items": 63,
-    "deduplicated_items": 52,
-    "final_items": 52
+    "deduplicated_items": 49,
+    "final_items": 49
   },
   "items": [
+    {
+      "id": "af01f7d798cda484",
+      "fuente_id": "huawei_central",
+      "fuente_nombre": "Huawei Central",
+      "tipo": "rss_web",
+      "subtipo": "medio_especializado",
+      "grupo_fuente": "huawei",
+      "nivel_fuente": "secundaria_especializada",
+      "categoria": "moviles",
+      "idioma_original": "en",
+      "prioridad_fuente": 5,
+      "analizar": true,
+      "resumir": true,
+      "titulo": "Se anuncia el teléfono con batería Honor Power 3, que tendrá un color burdeos similar al del iPhone",
+      "titulo_original": "Honor Power 3 battery phone announced, will bring iPhone-like burgundy color",
+      "enlace": "https://www.huaweicentral.com/honor-power-3-battery-phone-announced/",
+      "fecha": "2026-12-16T11:22:41.000Z",
+      "resumen_corto": "Honor ha anunciado oficialmente que el Honor Power 3 llegará el próximo mes y las reservas comenzarán el 14 de enero de 2027.",
+      "resumen_largo": "Honor ha anunciado oficialmente que el Honor Power 3 llegará el próximo mes y las reservas comenzarán el 14 de enero de 2027. La compañía también compartió un adelanto, que muestra el diseño de la cámara horizontal similar al modelo anterior, pero esta vez, todos los sensores de la cámara son del mismo tamaño. Sin embargo, el Power 3 utilizará un nuevo […] El puesto que se anunció el teléfono con batería Honor Power 3 traerá un color burdeos similar al del iPhone que apareció por primera vez en Huawei Central.",
+      "texto_original": "Honor has officially announced that the Honor Power 3 is coming next month, and reservations will start on January 14th, 2027. The company also shared a teaser, showing the horizontal camera layout similar to the previous model, but this time, all camera sensors are the same size. However, the Power 3 will use a new […] The post Honor Power 3 battery phone announced, will bring iPhone-like burgundy color appeared first on Huawei Central .",
+      "analisis": {
+        "version": 2,
+        "processed_at": "2026-12-17T00:50:07.778Z",
+        "index": 26,
+        "resumen": {
+          "generado": true,
+          "origen": "translated"
+        },
+        "idioma_detectado": "es",
+        "idioma_original": "en",
+        "categoria": "moviles",
+        "categorias_secundarias": [
+          "baterias_energia",
+          "inteligencia_artificial",
+          "vehiculos_energia"
+        ],
+        "category_scores": {
+          "moviles": 5,
+          "baterias_energia": 2,
+          "inteligencia_artificial": 1,
+          "vehiculos_energia": 1,
+          "software_internet": 1
+        },
+        "entidades": [
+          "Huawei",
+          "iPhone",
+          "Honor"
+        ],
+        "cifras_detectadas": [
+          "3 b",
+          "2027",
+          "3 w"
+        ],
+        "content_type": "report",
+        "clickbait": {
+          "detected": false,
+          "score": 0,
+          "signals": []
+        },
+        "spam": {
+          "detected": false,
+          "score": 0,
+          "signals": [],
+          "url_count": 0
+        },
+        "calidad": 97,
+        "relevancia": 83,
+        "confiabilidad_fuente": 75,
+        "readability": {
+          "words": 166,
+          "sentences": 7,
+          "average_words_per_sentence": 23.71
+        },
+        "duplicate": {
+          "detected": false,
+          "type": null,
+          "similarity": 0,
+          "similar_to": null
+        }
+      },
+      "final_score": 85.9
+    },
     {
       "id": "fd9abc925b5ad9eb",
       "fuente_id": "huawei_central",
@@ -50,8 +132,8 @@
       "texto_original": "Huawei’s Ascend AI chip is set to become its biggest source of profit growth in the next few years, says Li Jiankun, a prominent Chinese telecom analyst and industry commentator on China’s semiconductor development. He says each Ascend AI accelerator can reach 100,000 yuan (nearly 15k USD) in profit. If the company ships 3 million […] The post Huawei Ascend AI chips are fully booked through 2027 appeared first on Huawei Central .",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.887Z",
-        "index": 26,
+        "processed_at": "2026-12-17T00:50:07.785Z",
+        "index": 33,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -108,241 +190,6 @@
       "final_score": 83.9
     },
     {
-      "id": "a0533daff8ff9488",
-      "fuente_id": "huawei_central",
-      "fuente_nombre": "Huawei Central",
-      "tipo": "rss_web",
-      "subtipo": "medio_especializado",
-      "grupo_fuente": "huawei",
-      "nivel_fuente": "secundaria_especializada",
-      "categoria": "moviles",
-      "idioma_original": "en",
-      "prioridad_fuente": 5,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "El buque insignia Huawei Pura 90 vendió 2 millones de unidades",
-      "titulo_original": "Huawei Pura 90 flagship sold 2 million units",
-      "enlace": "https://www.huaweicentral.com/huawei-pura-90-flagship-sold-2-million-units/",
-      "fecha": "2026-12-16T05:18:46.000Z",
-      "resumen_corto": "La serie Huawei Pura 90 ha alcanzado un nuevo hito en ventas, superando los 2 millones de unidades vendidas en China desde su lanzamiento.",
-      "resumen_largo": "La serie Huawei Pura 90 ha alcanzado un nuevo hito en ventas, superando los 2 millones de unidades vendidas en China desde su lanzamiento. RD Observation, un blogger de Weibo que rastrea las ventas de teléfonos inteligentes, reveló que la serie Pura 90 vendió 2.001 millones de unidades en la semana 49 de 2026. Los datos anteriores muestran que la serie Pura 90 superó el millón de ventas […] La publicación El buque insignia Huawei Pura 90 vendió 2 millones de unidades apareció por primera vez en Huawei Central.",
-      "texto_original": "Huawei Pura 90 series has achieved a new sales milestone, topping 2 million units sold in China since launch. RD Observation, a Weibo blogger who tracks smartphone sales, revealed the Pura 90 series sold 2.001 million units by the 49th week of 2026. Previous data shows that the Pura 90 series exceeded 1 million sales […] The post Huawei Pura 90 flagship sold 2 million units appeared first on Huawei Central .",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.890Z",
-        "index": 29,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "en",
-        "categoria": "moviles",
-        "categorias_secundarias": [
-          "inteligencia_artificial",
-          "vehiculos_energia",
-          "software_internet"
-        ],
-        "category_scores": {
-          "moviles": 5,
-          "inteligencia_artificial": 1,
-          "vehiculos_energia": 1,
-          "software_internet": 1
-        },
-        "entidades": [
-          "Huawei"
-        ],
-        "cifras_detectadas": [
-          "2 m",
-          "2.001 m",
-          "2026",
-          "1 m"
-        ],
-        "content_type": "report",
-        "clickbait": {
-          "detected": false,
-          "score": 25,
-          "signals": [
-            "\\brevealed\\b"
-          ]
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 97,
-        "relevancia": 78,
-        "confiabilidad_fuente": 75,
-        "readability": {
-          "words": 142,
-          "sentences": 9,
-          "average_words_per_sentence": 15.78
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 83.9
-    },
-    {
-      "id": "398571ebd04a628a",
-      "fuente_id": "huawei_central",
-      "fuente_nombre": "Huawei Central",
-      "tipo": "rss_web",
-      "subtipo": "medio_especializado",
-      "grupo_fuente": "huawei",
-      "nivel_fuente": "secundaria_especializada",
-      "categoria": "moviles",
-      "idioma_original": "en",
-      "prioridad_fuente": 5,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "Las ventas de chips Huawei Ascend AI impulsarán el crecimiento de los proveedores chinos: informe",
-      "titulo_original": "Huawei Ascend AI chip sales will drive Chinese suppliers’ growth: Report",
-      "enlace": "https://www.huaweicentral.com/huawei-ascend-ai-chip-sales-will-drive-chinese-suppliers-growth-report/",
-      "fecha": "2026-12-15T11:25:54.000Z",
-      "resumen_corto": "Nomura, un banco de inversión japonés, sugiere que el aumento en las ventas de chips Huawei Ascend AI puede ayudar a impulsar el crecimiento de los proveedores chinos.",
-      "resumen_largo": "Nomura, un banco de inversión japonés, sugiere que el aumento en las ventas de chips Huawei Ascend AI puede ayudar a impulsar el crecimiento de los proveedores chinos. La compañía pretende aumentar su producción de semiconductores de IA, lo que eventualmente contribuirá al progreso tecnológico de China. Huawei anunció recientemente un objetivo de envío de chipset Ascend 10x en los próximos cinco años.",
-      "texto_original": "Nomura, a Japanese investment bank, suggests the increase in Huawei Ascend AI chip sales can help drive Chinese suppliers’ growth. The company aims to ramp up its AI semiconductor production, which will eventually contribute to China’s tech progress. Huawei recently announced a 10x Ascend chipset shipment target in the next five years. After achieving over […] The post Huawei Ascend AI chip sales will drive Chinese suppliers’ growth: Report appeared first on Huawei Central .",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.897Z",
-        "index": 40,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "en",
-        "categoria": "semiconductores",
-        "categorias_secundarias": [
-          "inteligencia_artificial",
-          "moviles",
-          "hardware"
-        ],
-        "category_scores": {
-          "semiconductores": 4,
-          "inteligencia_artificial": 2,
-          "moviles": 1,
-          "hardware": 1,
-          "vehiculos_energia": 1,
-          "software_internet": 1,
-          "tecnologia": 1
-        },
-        "entidades": [
-          "Huawei"
-        ],
-        "cifras_detectadas": [],
-        "content_type": "report",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 92,
-        "relevancia": 78,
-        "confiabilidad_fuente": 75,
-        "readability": {
-          "words": 144,
-          "sentences": 8,
-          "average_words_per_sentence": 18
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 82.15
-    },
-    {
-      "id": "9376fee49a0400c2",
-      "fuente_id": "bbc_mundo",
-      "fuente_nombre": "BBC Mundo",
-      "tipo": "rss_web",
-      "subtipo": "medio_generalista",
-      "grupo_fuente": "bbc",
-      "nivel_fuente": "medio_profesional",
-      "categoria": "actualidad",
-      "idioma_original": "es",
-      "prioridad_fuente": 5,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
-      "titulo_original": "Cuba anuncia el indulto de 709 presos por Navidad en plena tensión con EE.UU.",
-      "enlace": "https://www.bbc.com/mundo/articles/c893rzn12x30o?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-16T03:08:45.000Z",
-      "resumen_corto": "Cuba anunció este martes un indulto presidencial a 709 presos con motivo de las fiestas navideñas.",
-      "resumen_largo": "Cuba anunció este martes un indulto presidencial a 709 presos con motivo de las fiestas navideñas. El gobierno del presidente Miguel Díaz-Canel comunicó la decisión al papa León XIV como parte de las \"relaciones respetuosas y fluidas\" que mantiene con la Santa Sede, según un comunicado difundido por Granma, órgano oficial del Partido Comunista de Cuba. Las autoridades no divulgaron los nombres de los beneficiarios del indulto colectivo, el tercero de este año tras dos anteriores en febrero y abril.",
-      "texto_original": "Cuba anunció este martes un indulto presidencial a 709 presos con motivo de las fiestas navideñas. El gobierno del presidente Miguel Díaz-Canel comunicó la decisión al papa León XIV como parte de las \"relaciones respetuosas y fluidas\" que mantiene con la Santa Sede, según un comunicado difundido por Granma, órgano oficial del Partido Comunista de Cuba. Las autoridades no divulgaron los nombres de los beneficiarios del indulto colectivo, el tercero de este año tras dos anteriores en febrero y abril. Los medios cubanoestadounidenses Martí Noticias y CiberCuba reportaron la excarcelación de al menos cuatro presos políticos, entre ellos varios de los condenados por las protestas antigubernamentales del 11 de julio de 2021. La Habana calificó el indulto como un \"gesto soberano\" y aseguró haber tenido en cuenta la naturaleza de los delitos, la buena conducta de los reclusos, su estado de salud y el tiempo de condena cumplido. El comunicado, divulgado en el principal noticiero de la televisión estatal, no precisa cuándo saldrán en libertad los indultados ni por qué delitos fueron condenados.",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.892Z",
-        "index": 31,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "es",
-        "categoria": "actualidad",
-        "categorias_secundarias": [
-          "vehiculos_energia",
-          "inteligencia_artificial",
-          "moviles"
-        ],
-        "category_scores": {
-          "actualidad": 4,
-          "vehiculos_energia": 3,
-          "inteligencia_artificial": 1,
-          "moviles": 1
-        },
-        "entidades": [],
-        "cifras_detectadas": [
-          "2021"
-        ],
-        "content_type": "report",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 92,
-        "relevancia": 73,
-        "confiabilidad_fuente": 80,
-        "readability": {
-          "words": 224,
-          "sentences": 14,
-          "average_words_per_sentence": 16
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 81.4
-    },
-    {
       "id": "93fc7a87e42f3656",
       "fuente_id": "huawei_central",
       "fuente_nombre": "Huawei Central",
@@ -364,8 +211,8 @@
       "texto_original": "Huawei Pura X View wide-screen smartphone climbed further, according to recent sales data. Weibo’s RDObservation released the 49th-week smartphone sales figure for 2026, confirming that the Huawei Pura X View has sold more than 1.3861 million units, only a few units away from 1.4 million units. In week 47, the cumulative sales of Huawei Pura […] The post Huawei’s first wide-screen bar-type phone continues to climb in sales appeared first on Huawei Central .",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.886Z",
-        "index": 25,
+        "processed_at": "2026-12-17T00:50:07.784Z",
+        "index": 32,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -441,8 +288,8 @@
       "texto_original": "La situación se repetía con cierta frecuencia en la consulta del psicoanalista Lucas Charafeddine Bulamah. Mujeres casadas que habían acudido a terapia psicoanalítica buscaban un segundo terapeuta para contarle algo que no se habían atrevido a revelar al primero: estaban engañando a sus maridos. Querían hablar, pero no poner fin a sus matrimonios ni a sus romances. Tampoco querían decepcionar a su primer analista al admitir este \"defecto\" durante el proceso. Este perfil de pacientes despertó el interés de Bulamah, un psicólogo que ha centrado su investigación en el psicoanálisis contemporáneo y que cuestiona la forma en que se abordan temas como el deseo, el sexo y las relaciones románticas. \"Casi siempre que hablamos de infidelidad, reservamos una buena parte de nuestra paciencia para ofrecer apoyo a la persona traicionada\", afirma Bulamah en una entrevista con BBC Brasil. Pero el papel de los terapeutas no es el de guardianes de la moral matrimonial, sostiene. \"Mi tarea como psicoanalista es decir: así es la vida\", explica. Es decir, la infidelidad es una posibilidad que siempre está presente.",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.882Z",
-        "index": 18,
+        "processed_at": "2026-12-17T00:50:07.779Z",
+        "index": 27,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -497,7 +344,87 @@
       "final_score": 80.2
     },
     {
-      "id": "44619045cdf3e747",
+      "id": "58be59572307dea2",
+      "fuente_id": "huawei_central",
+      "fuente_nombre": "Huawei Central",
+      "tipo": "rss_web",
+      "subtipo": "medio_especializado",
+      "grupo_fuente": "huawei",
+      "nivel_fuente": "secundaria_especializada",
+      "categoria": "moviles",
+      "idioma_original": "en",
+      "prioridad_fuente": 5,
+      "analizar": true,
+      "resumir": true,
+      "titulo": "Honor lanzó la edición limitada Magic 9 Pro Max Lucky Red",
+      "titulo_original": "Honor launched Magic 9 Pro Max Lucky Red limited edition",
+      "enlace": "https://www.huaweicentral.com/honor-magic-9-pro-max-lucky-red-variant/",
+      "fecha": "2026-12-16T10:53:11.000Z",
+      "resumen_corto": "Honor ha anunciado oficialmente la edición limitada Magic 9 Pro Max New Year en rojo afortunado a 8499 yuanes ($ 1268) y estará disponible por tiempo limitado el 24 de diciembre.",
+      "resumen_largo": "Honor ha anunciado oficialmente la edición limitada Magic 9 Pro Max New Year en rojo afortunado a 8499 yuanes ($ 1268) y estará disponible por tiempo limitado el 24 de diciembre. El modelo Lucky Red presenta un color rojo brillante festivo que cubre el panel posterior, el marco medio y el anillo de la lente, creando un contraste para […] La publicación Honor lanzó la edición limitada Magic 9 Pro Max Lucky Red apareció por primera vez en Huawei Central.",
+      "texto_original": "Honor has officially announced the Magic 9 Pro Max New Year limited edition in lucky red at 8499 yuan ($1,268), and it will be available for a limited time on December 24. The lucky red model features a festive bright red color that covers the back panel, mid-frame, and lens ring, creating a contrast for […] The post Honor launched Magic 9 Pro Max Lucky Red limited edition appeared first on Huawei Central .",
+      "analisis": {
+        "version": 2,
+        "processed_at": "2026-12-17T00:50:07.780Z",
+        "index": 28,
+        "resumen": {
+          "generado": true,
+          "origen": "translated"
+        },
+        "idioma_detectado": "es",
+        "idioma_original": "en",
+        "categoria": "inteligencia_artificial",
+        "categorias_secundarias": [
+          "moviles",
+          "hardware",
+          "software_internet"
+        ],
+        "category_scores": {
+          "inteligencia_artificial": 2,
+          "moviles": 2,
+          "hardware": 1,
+          "software_internet": 1
+        },
+        "entidades": [
+          "Huawei",
+          "Honor"
+        ],
+        "cifras_detectadas": [
+          "8499",
+          "$ 1268",
+          "$1,268"
+        ],
+        "content_type": "report",
+        "clickbait": {
+          "detected": false,
+          "score": 0,
+          "signals": []
+        },
+        "spam": {
+          "detected": false,
+          "score": 0,
+          "signals": [],
+          "url_count": 0
+        },
+        "calidad": 97,
+        "relevancia": 67,
+        "confiabilidad_fuente": 75,
+        "readability": {
+          "words": 156,
+          "sentences": 5,
+          "average_words_per_sentence": 31.2
+        },
+        "duplicate": {
+          "detected": false,
+          "type": null,
+          "similarity": 0,
+          "similar_to": null
+        }
+      },
+      "final_score": 79.5
+    },
+    {
+      "id": "8d659bb72c7d2898",
       "fuente_id": "bbc_mundo",
       "fuente_nombre": "BBC Mundo",
       "tipo": "rss_web",
@@ -509,38 +436,36 @@
       "prioridad_fuente": 5,
       "analizar": true,
       "resumir": true,
-      "titulo": "Por qué el gobierno de De la Espriella en Colombia corta ahora relaciones con Cuba y Nicaragua",
-      "titulo_original": "Por qué el gobierno de De la Espriella en Colombia corta ahora relaciones con Cuba y Nicaragua",
-      "enlace": "https://www.bbc.com/mundo/articles/cm3rg50pq8pno?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-16T18:38:21.000Z",
-      "resumen_corto": "En una de sus decisiones más significativas como presidente de Colombia, Abelardo de la Espriella anunció el lunes 14 de diciembre la ruptura de relaciones diplomáticas con Cuba y Nicaragua.",
-      "resumen_largo": "En una de sus decisiones más significativas como presidente de Colombia, Abelardo de la Espriella anunció el lunes 14 de diciembre la ruptura de relaciones diplomáticas con Cuba y Nicaragua. Acusó a los gobiernos de ambos países de ser autoritarios y de dar refugio a \"corruptos y criminales\" que atentan contra la democracia colombiana. También defendió un decreto firmado el 1 de diciembre con el que, según aseguró, Colombia recuperó unos 22.000 kilómetros cuadrados de mar territorial frente a Nicaragua en el archipiélago de San Andrés, Providencia y Santa Catalina.",
-      "texto_original": "En una de sus decisiones más significativas como presidente de Colombia, Abelardo de la Espriella anunció el lunes 14 de diciembre la ruptura de relaciones diplomáticas con Cuba y Nicaragua. Acusó a los gobiernos de ambos países de ser autoritarios y de dar refugio a \"corruptos y criminales\" que atentan contra la democracia colombiana. También defendió un decreto firmado el 1 de diciembre con el que, según aseguró, Colombia recuperó unos 22.000 kilómetros cuadrados de mar territorial frente a Nicaragua en el archipiélago de San Andrés, Providencia y Santa Catalina. El propio documento precisa que la medida es de carácter técnico y no modifica por sí sola las fronteras marítimas ni las obligaciones internacionales de Colombia. Pero reactiva una vieja disputa entre Bogotá y Managua por la soberanía de dichas aguas. Las consecuencias de estas decisiones están por verse. Sí está claro que suponen un giro notorio en la política exterior colombiana, dirigida los cuatro años previos por el gobierno de Gustavo Petro, antagonista ideológico al actual.",
+      "titulo": "Cómo la Argentina de Milei acabó entrando en recesión en medio de una economía \"a dos velocidades\"",
+      "titulo_original": "Cómo la Argentina de Milei acabó entrando en recesión en medio de una economía \"a dos velocidades\"",
+      "enlace": "https://www.bbc.com/mundo/articles/cmy49x9py384o?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-16T19:52:10.000Z",
+      "resumen_corto": "Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles.",
+      "resumen_largo": "Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles. ¿Qué está pasando con la economía del país y cuál es la perspectiva para 2027?",
+      "texto_original": "Argentina entró oficialmente en recesión técnica en el segundo trimestre de 2026, según los datos oficiales divulgados este miércoles. ¿Qué está pasando con la economía del país y cuál es la perspectiva para 2027?",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.866Z",
-        "index": 0,
+        "processed_at": "2026-12-17T00:50:07.764Z",
+        "index": 8,
         "resumen": {
           "generado": true,
           "origen": "translated"
         },
         "idioma_detectado": "es",
         "idioma_original": "es",
-        "categoria": "actualidad",
+        "categoria": "inteligencia_artificial",
         "categorias_secundarias": [
-          "vehiculos_energia",
-          "inteligencia_artificial",
-          "semiconductores"
+          "actualidad"
         ],
         "category_scores": {
-          "actualidad": 6,
-          "vehiculos_energia": 3,
           "inteligencia_artificial": 2,
-          "semiconductores": 1,
-          "moviles": 1
+          "actualidad": 2
         },
         "entidades": [],
-        "cifras_detectadas": [],
+        "cifras_detectadas": [
+          "2026",
+          "2027"
+        ],
         "content_type": "report",
         "clickbait": {
           "detected": false,
@@ -553,13 +478,13 @@
           "signals": [],
           "url_count": 0
         },
-        "calidad": 87,
-        "relevancia": 73,
+        "calidad": 92,
+        "relevancia": 65,
         "confiabilidad_fuente": 80,
         "readability": {
-          "words": 218,
-          "sentences": 13,
-          "average_words_per_sentence": 16.77
+          "words": 89,
+          "sentences": 5,
+          "average_words_per_sentence": 17.8
         },
         "duplicate": {
           "detected": false,
@@ -568,84 +493,7 @@
           "similar_to": null
         }
       },
-      "final_score": 79.65
-    },
-    {
-      "id": "ec022fbdf0d7cf6d",
-      "fuente_id": "huawei_google",
-      "fuente_nombre": "Huawei Central",
-      "tipo": "rss_web",
-      "subtipo": "google_news",
-      "grupo_fuente": "huawei",
-      "nivel_fuente": "agregador",
-      "categoria": "moviles",
-      "idioma_original": "en",
-      "prioridad_fuente": 4,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "Se anuncia el teléfono con batería Honor Power 3, que tendrá un color burdeos similar al del iPhone",
-      "titulo_original": "Honor Power 3 battery phone announced, will bring iPhone-like burgundy color - Huawei Central",
-      "enlace": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9yaVRmUVdCeGVaSFY4eUp5cUE3d0paWjFqTjFhVTVmSC1KVEljYkxjS1J4ZkJEUGlqSThTLWlOQ3FCTlU1TnllTFpnZVpyMm15LVVIbFdOUzkyTktoNHVuZW9Qa1ZsY2NvVlZ3b2JsSXdUYUpEb1A00gF8QVVfeXFMTkxxNE5GU3lXdDNUSVMtODZpZmZnYUszRFBCOU96REt5VFZWQWRaWEtGZWI4SWE4ZUpkeUNXemJBZWYteFB0dTA2bDlOSldlUWItS2Y2a2ZrX2RrOFc0cmJRUnRvQTBydllobDJ4akVRSEZNekJBZm05Vy1VeA?oc=5",
-      "fecha": "2026-12-16T11:27:49.000Z",
-      "resumen_corto": "Se anuncia el teléfono con batería Honor Power 3, que tendrá un color burdeos similar al iPhone Huawei Central",
-      "resumen_largo": "Se anuncia el teléfono con batería Honor Power 3, que tendrá un color burdeos similar al iPhone Huawei Central",
-      "texto_original": "Honor Power 3 battery phone announced, will bring iPhone-like burgundy color Huawei Central",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.881Z",
-        "index": 17,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "en",
-        "categoria": "moviles",
-        "categorias_secundarias": [
-          "baterias_energia",
-          "inteligencia_artificial"
-        ],
-        "category_scores": {
-          "moviles": 5,
-          "baterias_energia": 2,
-          "inteligencia_artificial": 1
-        },
-        "entidades": [
-          "Huawei",
-          "iPhone",
-          "Honor"
-        ],
-        "cifras_detectadas": [
-          "3 b"
-        ],
-        "content_type": "report",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 95,
-        "relevancia": 75,
-        "confiabilidad_fuente": 63,
-        "readability": {
-          "words": 67,
-          "sentences": 1,
-          "average_words_per_sentence": 67
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 79
+      "final_score": 78.2
     },
     {
       "id": "23d7fd61247af2c5",
@@ -669,8 +517,8 @@
       "texto_original": "2027 Semiconductor Outlook: Webinars & Reports TechInsights",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.901Z",
-        "index": 47,
+        "processed_at": "2026-12-17T00:50:07.790Z",
+        "index": 44,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -725,6 +573,80 @@
       "final_score": 77.5
     },
     {
+      "id": "c314d9fb3e1e61b7",
+      "fuente_id": "bbc_mundo",
+      "fuente_nombre": "BBC Mundo",
+      "tipo": "rss_web",
+      "subtipo": "medio_generalista",
+      "grupo_fuente": "bbc",
+      "nivel_fuente": "medio_profesional",
+      "categoria": "actualidad",
+      "idioma_original": "es",
+      "prioridad_fuente": 5,
+      "analizar": true,
+      "resumir": true,
+      "titulo": "4 cascos azules de la ONU mueren en los Altos del Golán por disparos del ejército israelí",
+      "titulo_original": "4 cascos azules de la ONU mueren en los Altos del Golán por disparos del ejército israelí",
+      "enlace": "https://www.bbc.com/mundo/articles/c67422ldpxw3o?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-16T23:28:39.000Z",
+      "resumen_corto": "Anteriormente, el secretario general de la ONU había informado de que 12 cascos azules nepalíes de la Fuerza de las Naciones Unidas de Observación de la Separación (UNDOF, por sus siglas en inglés) habían resultado heridos en el incidente de este miércoles ocurrido en la zona del monte Hermón.",
+      "resumen_largo": "Cuatro cascos azules de Nepal murieron después de que su posición en los Altos del Golán, en el sur de Siria, fuera alcanzada por fuego de artillería israelí, según informó un funcionario de la ONU. Anteriormente, el secretario general de la ONU había informado de que 12 cascos azules nepalíes de la Fuerza de las Naciones Unidas de Observación de la Separación (UNDOF, por sus siglas en inglés) habían resultado heridos en el incidente de este miércoles ocurrido en la zona del monte Hermón. El gobierno de Israel expresó su \"profundo pesar\" a Nepal por lo que sus fuerzas armadas describieron como un ataque de artillería \"involuntario\" contra una instalación de la ONU.",
+      "texto_original": "Cuatro cascos azules de Nepal murieron después de que su posición en los Altos del Golán, en el sur de Siria, fuera alcanzada por fuego de artillería israelí, según informó un funcionario de la ONU. Anteriormente, el secretario general de la ONU había informado de que 12 cascos azules nepalíes de la Fuerza de las Naciones Unidas de Observación de la Separación (UNDOF, por sus siglas en inglés) habían resultado heridos en el incidente de este miércoles ocurrido en la zona del monte Hermón. El gobierno de Israel expresó su \"profundo pesar\" a Nepal por lo que sus fuerzas armadas describieron como un ataque de artillería \"involuntario\" contra una instalación de la ONU. El Ministerio de Asuntos Exteriores de Nepal lo describió como un \"ataque atroz\" que constituía \"una grave violación de los principios del derecho internacional y de la protección que se brinda a las fuerzas de paz de la ONU\". El gobierno de Siria también afirmó que condenaba \"en los términos más enérgicos\" lo que describió como un \"ataque\" de Israel contra la posición de la ONU. Israel invadió parte del sur de Siria tras la caída del régimen de Bashar al Assad hace dos años y desplegó tropas en la zona de separación previamente desmilitarizada entre los Altos del Golán ocupados y Siria, así como en varias áreas adyacentes y en la cima del monte Hermón.",
+      "analisis": {
+        "version": 2,
+        "processed_at": "2026-12-17T00:50:07.758Z",
+        "index": 1,
+        "resumen": {
+          "generado": true,
+          "origen": "translated"
+        },
+        "idioma_detectado": "es",
+        "idioma_original": "es",
+        "categoria": "militar",
+        "categorias_secundarias": [
+          "inteligencia_artificial",
+          "actualidad",
+          "moviles"
+        ],
+        "category_scores": {
+          "militar": 5,
+          "inteligencia_artificial": 2,
+          "actualidad": 2,
+          "moviles": 1,
+          "vehiculos_energia": 1
+        },
+        "entidades": [],
+        "cifras_detectadas": [],
+        "content_type": "report",
+        "clickbait": {
+          "detected": false,
+          "score": 0,
+          "signals": []
+        },
+        "spam": {
+          "detected": false,
+          "score": 0,
+          "signals": [],
+          "url_count": 0
+        },
+        "calidad": 87,
+        "relevancia": 65,
+        "confiabilidad_fuente": 80,
+        "readability": {
+          "words": 290,
+          "sentences": 10,
+          "average_words_per_sentence": 29
+        },
+        "duplicate": {
+          "detected": false,
+          "type": null,
+          "similarity": 0,
+          "similar_to": null
+        }
+      },
+      "final_score": 76.45
+    },
+    {
       "id": "8b843dfcd7c0a008",
       "fuente_id": "catl_google",
       "fuente_nombre": "CATL",
@@ -746,8 +668,8 @@
       "texto_original": "CATL and Partners Celebrate Inauguration of Indonesia Battery Plant 宁德时代·CATL",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.902Z",
-        "index": 50,
+        "processed_at": "2026-12-17T00:50:07.791Z",
+        "index": 47,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -821,8 +743,8 @@
       "texto_original": "Xiaomi MiMo Studio Xiaomi",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.902Z",
-        "index": 51,
+        "processed_at": "2026-12-17T00:50:07.791Z",
+        "index": 48,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -871,7 +793,7 @@
       "final_score": 75.85
     },
     {
-      "id": "5950ea44a3a2fe95",
+      "id": "436efc549b4359fe",
       "fuente_id": "huawei_central",
       "fuente_nombre": "Huawei Central",
       "tipo": "rss_web",
@@ -883,17 +805,17 @@
       "prioridad_fuente": 5,
       "analizar": true,
       "resumir": true,
-      "titulo": "Honor lanza un reloj inteligente de monitoreo de presión arterial similar a Huawei a un costo más económico",
-      "titulo_original": "Honor launching Huawei-like BP monitoring smartwatch at cheaper cost",
-      "enlace": "https://www.huaweicentral.com/honor-launching-huawei-like-bp-monitoring-smartwatch-at-cheaper-cost/",
-      "fecha": "2026-12-15T12:25:31.000Z",
-      "resumen_corto": "Honor lanzará un reloj inteligente similar a Huawei con monitoreo de presión arterial las 24 horas a finales de este mes.",
-      "resumen_largo": "Honor lanzará un reloj inteligente similar a Huawei con monitoreo de presión arterial las 24 horas a finales de este mes. La compañía ha incluido el nuevo dispositivo en su tienda en línea para pedidos anticipados, mostrando su apariencia, especificaciones clave y detalles de precios. El gigante tecnológico se está preparando para presentar Honor Life Watch H3 en las próximas semanas con funciones avanzadas de 24 horas […] La publicación Honor lanza un reloj inteligente de monitoreo de presión arterial similar a Huawei a un costo más económico apareció por primera vez en Huawei Central.",
-      "texto_original": "Honor will launch a Huawei-like smartwatch featuring 24-hour BP monitoring by the end of this month. The company has listed the new device on its online store for pre-order, showing its appearance, key specifications, and price details. The tech giant is preparing to unveil Honor Life Watch H3 in the coming weeks with advanced 24-hour […] The post Honor launching Huawei-like BP monitoring smartwatch at cheaper cost appeared first on Huawei Central .",
+      "titulo": "El teléfono plegable de pantalla ancha de Honor podría superar al Huawei Mate X8 en control de pliegues",
+      "titulo_original": "Honor’s wide-screen foldable phone could beat Huawei Mate X8 in crease control",
+      "enlace": "https://www.huaweicentral.com/honors-wide-screen-foldable-phone-could-beat-huawei-mate-x8-in-crease-control/",
+      "fecha": "2026-12-16T08:07:24.000Z",
+      "resumen_corto": "El mes pasado, Huawei presentó el teléfono plegable lateral Mate X8 con tecnología de control de pliegues magnético, que aplana la pantalla y reduce efectivamente el pliegue de la pantalla plegable.",
+      "resumen_largo": "Honor lanzará su primer teléfono plegable de pantalla ancha, con el objetivo de brindar un mejor control de arrugas en la pantalla que el Huawei Mate X8. El mes pasado, Huawei presentó el teléfono plegable lateral Mate X8 con tecnología de control de pliegues magnético, que aplana la pantalla y reduce efectivamente el pliegue de la pantalla plegable. La tecnología utiliza una estructura de soporte de acero de alta resistencia de tres etapas, […] The post El teléfono plegable de pantalla ancha de Honor podría vencer al Huawei Mate X8 en control de pliegues apareció por primera vez en Huawei Central.",
+      "texto_original": "Honor will launch its first wide-screen foldable phone, aiming to provide better display crease control than the Huawei Mate X8. Last month, Huawei introduced the Mate X8 side-folding phone with a magnetic crease control technology, which flattens the display and effectively reduces the foldable screen crease. The tech uses a three-stage high-strength steel support structure, […] The post Honor’s wide-screen foldable phone could beat Huawei Mate X8 in crease control appeared first on Huawei Central .",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.895Z",
-        "index": 38,
+        "processed_at": "2026-12-17T00:50:07.782Z",
+        "index": 30,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -907,11 +829,10 @@
           "hardware"
         ],
         "category_scores": {
-          "moviles": 6,
-          "tecnologia": 3,
+          "moviles": 5,
+          "tecnologia": 4,
           "inteligencia_artificial": 2,
           "hardware": 1,
-          "vehiculos_energia": 1,
           "software_internet": 1
         },
         "entidades": [
@@ -935,9 +856,9 @@
         "relevancia": 75,
         "confiabilidad_fuente": 65,
         "readability": {
-          "words": 162,
+          "words": 181,
           "sentences": 7,
-          "average_words_per_sentence": 23.14
+          "average_words_per_sentence": 25.86
         },
         "duplicate": {
           "detected": false,
@@ -970,8 +891,8 @@
       "texto_original": "Some private plugin skills may not load in ChatGPT OpenAI",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.893Z",
-        "index": 34,
+        "processed_at": "2026-12-17T00:50:07.786Z",
+        "index": 35,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -1021,82 +942,6 @@
       "final_score": 74.95
     },
     {
-      "id": "2a1709ebeba3f1bd",
-      "fuente_id": "techinsights_google",
-      "fuente_nombre": "TechInsights",
-      "tipo": "rss_web",
-      "subtipo": "google_news",
-      "grupo_fuente": "techinsights",
-      "nivel_fuente": "especializada_tecnica",
-      "categoria": "semiconductores",
-      "idioma_original": "en",
-      "prioridad_fuente": 5,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "El valor de los semiconductores automotrices está superando la producción de vehículos: lo que señala el Auto Semi Index del tercer trimestre de 2026",
-      "titulo_original": "Automotive Semiconductor Value Is Outgrowing Vehicle Production: What the Q3 2026 Auto Semi Index Signals - TechInsights",
-      "enlace": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYlRndmotdDlWUjhNN3F1cGVzdzBKY3lQeFM1VXRMdmxxUUUxTVFfTEgzX1lsSGx3OFNfNXNaUVloeWhMbjFLZzFUQXVjNEZYUHF0SmptTTh4UnRibmlzdXo0cFRudVNCQThMM2lDN0xZVnJoOXVha0hqR2NKR3hNWk1tMGFFaThXQnc?oc=5",
-      "fecha": "2026-12-10T19:47:32.000Z",
-      "resumen_corto": "El valor de los semiconductores automotrices está superando la producción de vehículos: lo que señala el Auto Semi Index del tercer trimestre de 2026 TechInsights",
-      "resumen_largo": "El valor de los semiconductores automotrices está superando la producción de vehículos: lo que señala el Auto Semi Index del tercer trimestre de 2026 TechInsights",
-      "texto_original": "Automotive Semiconductor Value Is Outgrowing Vehicle Production: What the Q3 2026 Auto Semi Index Signals TechInsights",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.901Z",
-        "index": 48,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "en",
-        "categoria": "semiconductores",
-        "categorias_secundarias": [
-          "vehiculos_energia",
-          "tecnologia"
-        ],
-        "category_scores": {
-          "semiconductores": 2,
-          "vehiculos_energia": 1,
-          "tecnologia": 1
-        },
-        "entidades": [
-          "TechInsights",
-          "Automotive Semiconductor"
-        ],
-        "cifras_detectadas": [
-          "2026"
-        ],
-        "content_type": "news",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 89,
-        "relevancia": 67,
-        "confiabilidad_fuente": 65,
-        "readability": {
-          "words": 81,
-          "sentences": 1,
-          "average_words_per_sentence": 81
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 74.2
-    },
-    {
       "id": "0455a95b58cb4fc1",
       "fuente_id": "bbc_mundo",
       "fuente_nombre": "BBC Mundo",
@@ -1118,8 +963,8 @@
       "texto_original": "Quienes esperen ver a Robert Downey Jr. en su papel de nuevo villano en Avengers: Doomsday tal vez deban replantearse el significado de la palabra \"ver\". Durante casi toda la película, permanece oculto tras la brillante máscara de su personaje. Con su capucha, Victor von Doom parece un aspirante a Darth Vader y posee un acento del que el mismísimo conde Drácula podría sentirse orgulloso. Tras una larga campaña publicitaria, Doomsday revela finalmente por qué el villano ha tomado el camino del mal y qué nefasto plan ha puesto en marcha; esto ofrece a los Vengadores un motivo para reunirse de nuevo y, a la película, una razón para existir. Este nuevo encuentro del grupo de superhéroes es el primero desde Avengers: Endgame (2019), que sigue siendo el mayor éxito de taquilla de todos los tiempos. Aquella cinta funcionó como una especie de \"reunión de antiguos alumnos\", en la que los Vengadores —junto a otros superhéroes del Universo Cinematográfico de Marvel (UCM)— viajaron al pasado para revertir un acontecimiento catastrófico que había convertido a la mitad de la población en polvo. Doomsday sigue la misma lógica de \"cuanto más, mejor\", incorporando a lo que parecen ser todos los personajes conocidos del UCM.",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.880Z",
-        "index": 15,
+        "processed_at": "2026-12-17T00:50:07.776Z",
+        "index": 24,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -1191,8 +1036,8 @@
       "texto_original": "Business Development & Partnerships Manager (BYD Flash Charging) BYD",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.884Z",
-        "index": 23,
+        "processed_at": "2026-12-17T00:50:07.783Z",
+        "index": 31,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -1267,8 +1112,8 @@
       "texto_original": "宁德时代 - AI Cloud Service 宁德时代·CATL",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.901Z",
-        "index": 49,
+        "processed_at": "2026-12-17T00:50:07.790Z",
+        "index": 46,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -1319,48 +1164,51 @@
       "final_score": 72.95
     },
     {
-      "id": "a951781fa5d76a21",
-      "fuente_id": "genbeta_google",
-      "fuente_nombre": "Genbeta",
+      "id": "f117fe6001603949",
+      "fuente_id": "techinsights_google",
+      "fuente_nombre": "TechInsights",
       "tipo": "rss_web",
       "subtipo": "google_news",
-      "grupo_fuente": "genbeta",
-      "nivel_fuente": "medio_especializado",
-      "categoria": "software_internet",
-      "idioma_original": "es",
-      "prioridad_fuente": 4,
+      "grupo_fuente": "techinsights",
+      "nivel_fuente": "especializada_tecnica",
+      "categoria": "semiconductores",
+      "idioma_original": "en",
+      "prioridad_fuente": 5,
       "analizar": true,
       "resumir": true,
-      "titulo": "Un estudio analizó la potencia de los faros LED de los coches. La conclusión es la que todos los conductores ya conocen",
-      "titulo_original": "Un estudio analizó la potencia de los faros LED de los coches. La conclusión es la que todos los conductores ya conocen - Genbeta",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPNEd0ZS1SYW9vWFNpT3B4dXBLamxldEtSdkROU0I0NnY1UFFYUS1RMlpmZFpVbUFfVTFsM2kwLTRrSXN3b0lucG5zUExwV1ROUzhIR2tid3ZZQmNLaXFWMjFpT2UxWlN4N1I1cndHZjQtWVlzSGNkTmhjd3NWMldQV2o0LWRmenZaWEtlNnNVdWVIS0Y3UGtDdnVjcWRKMlVvOFVqSDBWaXFPTFVPTU94ZEZTbExHTkky0gG-AUFVX3lxTFA5UktqbUFObFVlVkNxOW5qdnJjWTJaM05JeXpIUHBTLVQtbzkxVVJiVHhYYUtiVmR6QWpBM2FwSnBZMDJyd3pCbFQzU3VQVzcwY2R4YmJrbzFQbHBNLWZUcjF6ZTVvbFh6cXBQSS14RDNMaGtHSEpNdkJyMzZyWEUxWm9ZMUo3SlBleFBpQVoycS1BXzJCSDZYTmxDYlRIRkp3ZnJjVTE1MHJ2RjdNNnphUGl3aGJYZDktY3NiblE?oc=5",
-      "fecha": "2026-12-14T17:31:28.000Z",
-      "resumen_corto": "Un estudio analizó la potencia de los faros LED de los coches.",
-      "resumen_largo": "Un estudio analizó la potencia de los faros LED de los coches. La conclusión es la que todos los conductores ya conocen Genbeta",
-      "texto_original": "Un estudio analizó la potencia de los faros LED de los coches. La conclusión es la que todos los conductores ya conocen Genbeta",
+      "titulo": "Apple es el número 3 en portátiles. ¿Puede la MacBook Neo mantenerlo ahí? - Información técnica",
+      "titulo_original": "Apple Is Number 3 in Notebooks. Can the MacBook Neo Keep It There? - TechInsights",
+      "enlace": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX002SWlZOVhVeXhGdkt1RFh1N0hjeWtTcncwYzFKNjJFc2F6X1psT1FJUm5vQ1haa0ZFQ1lWNTVvTkVlT0lDNEc4STB3UVBZYkpSMThDSUVUczdXTXpqU2p0WXpFb2FUYzk5bm5xaUlodGFXeXJKd00waXJVN21feQ?oc=5",
+      "fecha": "2026-12-10T14:00:00.000Z",
+      "resumen_corto": "¿Puede la MacBook Neo mantenerlo ahí?",
+      "resumen_largo": "Apple es el número 3 en portátiles. ¿Puede la MacBook Neo mantenerlo ahí?",
+      "texto_original": "Apple Is Number 3 in Notebooks. Can the MacBook Neo Keep It There? TechInsights",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.898Z",
-        "index": 42,
+        "processed_at": "2026-12-17T00:50:07.790Z",
+        "index": 45,
         "resumen": {
           "generado": true,
           "origen": "translated"
         },
         "idioma_detectado": "es",
-        "idioma_original": "es",
-        "categoria": "vehiculos_energia",
+        "idioma_original": "en",
+        "categoria": "hardware",
         "categorias_secundarias": [
-          "inteligencia_artificial"
+          "software_internet",
+          "tecnologia"
         ],
         "category_scores": {
-          "vehiculos_energia": 2,
-          "inteligencia_artificial": 1
+          "hardware": 2,
+          "software_internet": 1,
+          "tecnologia": 1
         },
         "entidades": [
-          "Genbeta"
+          "Apple",
+          "TechInsights"
         ],
         "cifras_detectadas": [],
-        "content_type": "report",
+        "content_type": "news",
         "clickbait": {
           "detected": false,
           "score": 0,
@@ -1372,13 +1220,13 @@
           "signals": [],
           "url_count": 0
         },
-        "calidad": 90,
-        "relevancia": 63,
-        "confiabilidad_fuente": 60,
+        "calidad": 84,
+        "relevancia": 67,
+        "confiabilidad_fuente": 65,
         "readability": {
-          "words": 67,
-          "sentences": 6,
-          "average_words_per_sentence": 11.17
+          "words": 43,
+          "sentences": 10,
+          "average_words_per_sentence": 4.3
         },
         "duplicate": {
           "detected": false,
@@ -1387,7 +1235,81 @@
           "similar_to": null
         }
       },
-      "final_score": 71.7
+      "final_score": 72.45
+    },
+    {
+      "id": "1720dd99a7f35d68",
+      "fuente_id": "bbc_mundo",
+      "fuente_nombre": "BBC Mundo",
+      "tipo": "rss_web",
+      "subtipo": "medio_generalista",
+      "grupo_fuente": "bbc",
+      "nivel_fuente": "medio_profesional",
+      "categoria": "actualidad",
+      "idioma_original": "es",
+      "prioridad_fuente": 5,
+      "analizar": true,
+      "resumir": true,
+      "titulo": "\"Un chico de 14 años mató a mi hija en su escuela y fue absuelto. Ahora lucho por conseguir justicia\"",
+      "titulo_original": "\"Un chico de 14 años mató a mi hija en su escuela y fue absuelto. Ahora lucho por conseguir justicia\"",
+      "enlace": "https://www.bbc.com/mundo/articles/cqgm3020y14do?at_medium=RSS&at_campaign=rss",
+      "fecha": "2026-12-16T17:32:16.000Z",
+      "resumen_corto": "En su nuevo apartamento a las afueras de Kuala Lumpur, la capital de Malasia, Aapple Wong ordena con esmero el dormitorio de su hija.",
+      "resumen_largo": "En su nuevo apartamento a las afueras de Kuala Lumpur, la capital de Malasia, Aapple Wong ordena con esmero el dormitorio de su hija. Sobre el escritorio, el bálsamo labial y el teléfono móvil de Shing Xuen reposan junto a una fotografía enmarcada en la que la joven de 16 años posa con sus medallas tras un evento deportivo escolar. Sus peluches y una manta de Hello Kitty están cuidadosamente colocados sobre la cama.",
+      "texto_original": "En su nuevo apartamento a las afueras de Kuala Lumpur, la capital de Malasia, Aapple Wong ordena con esmero el dormitorio de su hija. Sobre el escritorio, el bálsamo labial y el teléfono móvil de Shing Xuen reposan junto a una fotografía enmarcada en la que la joven de 16 años posa con sus medallas tras un evento deportivo escolar. Sus peluches y una manta de Hello Kitty están cuidadosamente colocados sobre la cama. La habitación está tal y como a Shing Xuen le gustaba. Ella misma la diseñó. Pero nunca llegó a estrenarla. Antes de que pudiera mudarse a su nuevo hogar con su hermana y sus padres, Shing Xuen fue asesinada a puñaladas por un adolescente de 14 años. Tras un juicio que mantuvo en vilo a todo el país, el tribunal absolvió al menor del cargo de asesinato al determinar que, en el momento de los hechos, no se encontraba en pleno uso de sus facultades mentales.",
+      "analisis": {
+        "version": 2,
+        "processed_at": "2026-12-17T00:50:07.767Z",
+        "index": 12,
+        "resumen": {
+          "generado": true,
+          "origen": "translated"
+        },
+        "idioma_detectado": "es",
+        "idioma_original": "es",
+        "categoria": "inteligencia_artificial",
+        "categorias_secundarias": [
+          "moviles",
+          "vehiculos_energia",
+          "software_internet"
+        ],
+        "category_scores": {
+          "inteligencia_artificial": 2,
+          "moviles": 2,
+          "vehiculos_energia": 2,
+          "software_internet": 1,
+          "militar": 1
+        },
+        "entidades": [],
+        "cifras_detectadas": [],
+        "content_type": "news",
+        "clickbait": {
+          "detected": false,
+          "score": 0,
+          "signals": []
+        },
+        "spam": {
+          "detected": false,
+          "score": 0,
+          "signals": [],
+          "url_count": 0
+        },
+        "calidad": 79,
+        "relevancia": 65,
+        "confiabilidad_fuente": 70,
+        "readability": {
+          "words": 195,
+          "sentences": 14,
+          "average_words_per_sentence": 13.93
+        },
+        "duplicate": {
+          "detected": false,
+          "type": null,
+          "similarity": 0,
+          "similar_to": null
+        }
+      },
+      "final_score": 71.15
     },
     {
       "id": "9d8fd429ebeb83a8",
@@ -1411,8 +1333,8 @@
       "texto_original": "Dynamic Weird Machine Programming OpenAI",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.894Z",
-        "index": 36,
+        "processed_at": "2026-12-17T00:50:07.787Z",
+        "index": 37,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -1482,8 +1404,8 @@
       "texto_original": "AI use is accelerating. So is the gap between companies. OpenAI",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.894Z",
-        "index": 37,
+        "processed_at": "2026-12-17T00:50:07.787Z",
+        "index": 38,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -1529,6 +1451,86 @@
       "final_score": 70.15
     },
     {
+      "id": "543afe883e8ea9f8",
+      "fuente_id": "wccftech_google",
+      "fuente_nombre": "Wccftech",
+      "tipo": "rss_web",
+      "subtipo": "google_news",
+      "grupo_fuente": "wccftech",
+      "nivel_fuente": "medio_especializado",
+      "categoria": "hardware",
+      "idioma_original": "en",
+      "prioridad_fuente": 4,
+      "analizar": true,
+      "resumir": true,
+      "titulo": "AMD lleva FSR 4.1.2 a Unity con un nuevo complemento de código abierto, compatible con GPU Radeon RX 6000, RX 7000, RX 9000 y dispositivos portátiles para juegos",
+      "titulo_original": "AMD Brings FSR 4.1.2 To Unity With New Open-Source Plugin, Supporting Radeon RX 6000, RX 7000, RX 9000 GPUs And Gaming Handhelds - Wccftech",
+      "enlace": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSDBmU2p2M0IyZ3ZVY1ZvQm9EQ1cwWFNFQXMzb0xCZGVDNHA2cHROa0VweEZwUGNnN3NFaDFXRjQwei1ZZnM2TnFFMTZRRXEzZGIyVEZLVndYbExqQmc3SjEzUkprUmRXZWtTN25aYUtBNmMyTTVmYmlrYWNtU0pveTdDSGYtc2RkUW0wdFZVUTFjdXAzMHYzQ0xla3QtTTFQZ0JydDMtNnMxQ0pCZGtxSTUwN0djemVKNVM4Z0pTUU9PY0ZxUWxZUUZsNThXVTRvM2paRDBtcW1xUzlnYkNNZtIB5gFBVV95cUxPMm82S2s3Ulo0NEd5WlREaVZ2RTQtVTdxYVhlWHJvRWxGNy1ESXZMTlJNRTV5b3p5SUVMeldlXzBOalgyYXdnc2p3QlZqUUhFMFBPa1dHZVRlR0VuQUxRemNaTExocnZHakpyZ2tEekF5SUExX1FKYkM4MGV0Z2RrTHhCVXY1OEl1RVpWMEhtV1pTUnlKQTRDZGhmbll2Q0JNdmFBX1NrVmpZQURfOUJDc3dRZmp6YUZ2eGYxdHFXd1U3bGRFX1RCRjFkOEFreklXcGpLUU9GVGMwUW0xaElwQUVidE9IUQ?oc=5",
+      "fecha": "2026-12-16T15:24:03.000Z",
+      "resumen_corto": "AMD lleva FSR 4.1.2 a Unity con un nuevo complemento de código abierto, compatible con GPU Radeon RX 6000, RX 7000, RX 9000 y dispositivos portátiles para juegos Wccftech",
+      "resumen_largo": "AMD lleva FSR 4.1.2 a Unity con un nuevo complemento de código abierto, compatible con GPU Radeon RX 6000, RX 7000, RX 9000 y dispositivos portátiles para juegos Wccftech",
+      "texto_original": "AMD Brings FSR 4.1.2 To Unity With New Open-Source Plugin, Supporting Radeon RX 6000, RX 7000, RX 9000 GPUs And Gaming Handhelds Wccftech",
+      "analisis": {
+        "version": 2,
+        "processed_at": "2026-12-17T00:50:07.769Z",
+        "index": 17,
+        "resumen": {
+          "generado": true,
+          "origen": "translated"
+        },
+        "idioma_detectado": "es",
+        "idioma_original": "en",
+        "categoria": "hardware",
+        "categorias_secundarias": [
+          "tecnologia",
+          "semiconductores",
+          "vehiculos_energia"
+        ],
+        "category_scores": {
+          "hardware": 3,
+          "tecnologia": 2,
+          "semiconductores": 1,
+          "vehiculos_energia": 1
+        },
+        "entidades": [
+          "AMD",
+          "Wccftech"
+        ],
+        "cifras_detectadas": [
+          "6000",
+          "7000",
+          "9000"
+        ],
+        "content_type": "news",
+        "clickbait": {
+          "detected": false,
+          "score": 0,
+          "signals": []
+        },
+        "spam": {
+          "detected": false,
+          "score": 0,
+          "signals": [],
+          "url_count": 0
+        },
+        "calidad": 87,
+        "relevancia": 67,
+        "confiabilidad_fuente": 50,
+        "readability": {
+          "words": 100,
+          "sentences": 11,
+          "average_words_per_sentence": 9.09
+        },
+        "duplicate": {
+          "detected": false,
+          "type": null,
+          "similarity": 0,
+          "similar_to": null
+        }
+      },
+      "final_score": 69.75
+    },
+    {
       "id": "86ea52cdbf4cf67a",
       "fuente_id": "wccftech_google",
       "fuente_nombre": "Wccftech",
@@ -1550,8 +1552,8 @@
       "texto_original": "Qwen4-35B Now Runs Full-Context On 16GB RTX 5080 And M6 Macs, As Google’s LiteRT-LM Shrinks The Model To Just 10 GiB Of GPU Memory Wccftech",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.883Z",
-        "index": 19,
+        "processed_at": "2026-12-17T00:50:07.781Z",
+        "index": 29,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -1609,271 +1611,102 @@
       "final_score": 69.75
     },
     {
-      "id": "36892d4705bfc425",
-      "fuente_id": "wccftech_google",
-      "fuente_nombre": "Wccftech",
+      "id": "c2151710ad3dea1a",
+      "fuente_id": "genbeta_google",
+      "fuente_nombre": "Genbeta",
       "tipo": "rss_web",
       "subtipo": "google_news",
-      "grupo_fuente": "wccftech",
+      "grupo_fuente": "genbeta",
       "nivel_fuente": "medio_especializado",
-      "categoria": "hardware",
-      "idioma_original": "en",
-      "prioridad_fuente": 4,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "La iGPU Xe3 de Intel Core Ultra 9 4970K BFC con 16 unidades de cómputo ofrece un rendimiento de Geekbench 6 OpenCL un 32% menor que Arrow Lake",
-      "titulo_original": "Intel Core Ultra 9 4970K BFC’s Xe3 iGPU With 16 Compute Units Delivers 32% Lower Geekbench 6 OpenCL Performance Than Arrow Lake - Wccftech",
-      "enlace": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVXlTSWdmdEtBbjI1V3Y3OEYwSXdsWC1YZnFyWGVYSnVaRVh4SU1SVGFJNVlSMml3OEV2TFk4SGRPeWlnbGFVVnRwWERTallyaWNuanVjcV9aYUZFNGhDYVhxUHVKOUIwczB3cXBydm1nVDA3aEwwTmROSnhoeGljVENGLVR4QWR6X2dUZl9EQktkLWtWajdtWmR1aXZVNTdvX08teUNfTGJsQnlWZ3VhVHZlY9IBuAFBVV95cUxQTW91U3NyUmlsYUI5eXlJVXlTYmU0UGdEMlVUQ0RjdGF1MzFyczh4LWpBRnk0Y2l1Q3g0bHFoS1ZKQUZCVnhuZklGY2hhSENzaW1XcWFKQnBERGZjTEFVNDNBeWJlZlByemVMeV9oeU9BQ1QtR0x0b3U2dVdRb19MVjlyYmo2SXA1MUU2YTNnQmV1eFpGRzUtOUktcDFoS2FCc0htTGR0QU5kcG9UMHIwN25ydHFYUFhM?oc=5",
-      "fecha": "2026-12-16T10:44:50.000Z",
-      "resumen_corto": "La iGPU Xe3 de Intel Core Ultra 9 4970K BFC con 16 unidades de cómputo ofrece un rendimiento de Geekbench 6 OpenCL un 32% menor que Arrow Lake Wccftech",
-      "resumen_largo": "La iGPU Xe3 de Intel Core Ultra 9 4970K BFC con 16 unidades de cómputo ofrece un rendimiento de Geekbench 6 OpenCL un 32% menor que Arrow Lake Wccftech",
-      "texto_original": "Intel Core Ultra 9 4970K BFC’s Xe3 iGPU With 16 Compute Units Delivers 32% Lower Geekbench 6 OpenCL Performance Than Arrow Lake Wccftech",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.883Z",
-        "index": 20,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "en",
-        "categoria": "hardware",
-        "categorias_secundarias": [
-          "semiconductores",
-          "tecnologia"
-        ],
-        "category_scores": {
-          "hardware": 2,
-          "semiconductores": 1,
-          "tecnologia": 1
-        },
-        "entidades": [
-          "Intel",
-          "Wccftech"
-        ],
-        "cifras_detectadas": [
-          "4970",
-          "32%"
-        ],
-        "content_type": "news",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 87,
-        "relevancia": 67,
-        "confiabilidad_fuente": 50,
-        "readability": {
-          "words": 94,
-          "sentences": 1,
-          "average_words_per_sentence": 94
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 69.75
-    },
-    {
-      "id": "eeafabfbfaa330bb",
-      "fuente_id": "wccftech_google",
-      "fuente_nombre": "Wccftech",
-      "tipo": "rss_web",
-      "subtipo": "google_news",
-      "grupo_fuente": "wccftech",
-      "nivel_fuente": "medio_especializado",
-      "categoria": "hardware",
-      "idioma_original": "en",
-      "prioridad_fuente": 4,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "Primera mini PC AMD Ryzen 500 “Medusa” presentada como A10 Ultra de Geekom: CPU Zen 6 de próxima generación con memoria TDP de 80 W y LPCAMM2",
-      "titulo_original": "First AMD Ryzen 500 “Medusa” Mini PC Unveiled As Geekom’s A10 Ultra: Next-Gen Zen 6 CPU With 80W TDP & LPCAMM2 Memory - Wccftech",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYVNMdkxJNkpHWVNLcnVBa1dsRl9maVBmSUJ5d2NmSm5FbVVPYVdyX2UyREVfb0VDNlA4Q2NrM0gwUk9GazlTS2x2R2JDUzllcmFZZXc0b3RUNGM2LXd2bFBUQnBzaFMxV2JKRE5MM2tQS0lJak5Qdl93NnZNWS04WnRra1paemNRUDljUmhZeXNJa1ZuRzRhRVR6NS1BODNOTUHSAacBQVVfeXFMTWg2UFVfbVR2aGF0bk96dUduaXdsenpBTGlpVlNPZGRtUXUzY2pYa1l3U3lXWXJRVDJsc0RfYmg0Q2hIblRGR1VXWHNWY0tVek83aTZsb01oUUdEYmJyTDdwcWZJY1Nxcm1NOEg5YWlIMjJ5S2Rnb3lGYmpZX0JpYnVyeE54VkdNM01JV0hTZlFsNnpBUmFqall5dDZROUFfVDc5SmV3QWc?oc=5",
-      "fecha": "2026-12-16T08:55:38.000Z",
-      "resumen_corto": "Primera mini PC AMD Ryzen 500 “Medusa” presentada como A10 Ultra de Geekom: CPU Zen 6 de próxima generación con TDP de 80 W y memoria LPCAMM2 Wccftech",
-      "resumen_largo": "Primera mini PC AMD Ryzen 500 “Medusa” presentada como A10 Ultra de Geekom: CPU Zen 6 de próxima generación con TDP de 80 W y memoria LPCAMM2 Wccftech",
-      "texto_original": "First AMD Ryzen 500 “Medusa” Mini PC Unveiled As Geekom’s A10 Ultra: Next-Gen Zen 6 CPU With 80W TDP & LPCAMM2 Memory Wccftech",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.884Z",
-        "index": 22,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "en",
-        "categoria": "hardware",
-        "categorias_secundarias": [
-          "inteligencia_artificial",
-          "semiconductores",
-          "tecnologia"
-        ],
-        "category_scores": {
-          "hardware": 2,
-          "inteligencia_artificial": 1,
-          "semiconductores": 1,
-          "tecnologia": 1
-        },
-        "entidades": [
-          "AMD",
-          "Wccftech"
-        ],
-        "cifras_detectadas": [
-          "80 W",
-          "80W",
-          "2 M",
-          "2 W"
-        ],
-        "content_type": "news",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 87,
-        "relevancia": 67,
-        "confiabilidad_fuente": 50,
-        "readability": {
-          "words": 99,
-          "sentences": 1,
-          "average_words_per_sentence": 99
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 69.75
-    },
-    {
-      "id": "65e2e014d7247d52",
-      "fuente_id": "wccftech_google",
-      "fuente_nombre": "Wccftech",
-      "tipo": "rss_web",
-      "subtipo": "google_news",
-      "grupo_fuente": "wccftech",
-      "nivel_fuente": "medio_especializado",
-      "categoria": "hardware",
-      "idioma_original": "en",
-      "prioridad_fuente": 4,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "Las GPU AMD Radeon RX 9000 enfrentan un aumento de precios en enero de 2027 a medida que los costos de la memoria GDDR6 aumentan aproximadamente un 20%, hasta $ 60",
-      "titulo_original": "AMD Radeon RX 9000 GPUs Face A January 2027 Price Hike as GDDR6 Memory Costs Rise About 20%, Up to $60 - Wccftech",
-      "enlace": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSndXdEtSSld4d2NaSldUbk9yVHZXQlVZRUR3ZDhDSGR3Y1c4OHZqd09TczNBdFdLWE1GYVV6UGdsWDJQdFdRRGluMVdzaGpRY05CaXRhWGZVNUFVXzhsZDRqY0J1dl9GZjJMSE5IV1JxdHZYVU5QZkltczlvRU9TelFrR3d3eTl3Q0sySDZTNUNENmhGbFpjRjl1MHBMZ9IBowFBVV95cUxQaXBTMXZUOWpWRzlZQUQ1bUZUVFZxcnhvSEZGRWd0V3BYb3NEXzkwZDZhRTNHS3RjOTVycnhVeVdfSE5fLUk3VTVwcDU1VFdYVWlRM0g0RjAzRmFvZTZ6Tzh1bkFEVzJ3V1dVcFZkTW95OG1wTnNsUjBwMU5oVGVjQ2RkYWtIRy0zdFl4NDM5VnktWXRZdVB6cmo0MVVQU3RndlhF?oc=5",
-      "fecha": "2026-12-16T06:25:42.000Z",
-      "resumen_corto": "Las GPU AMD Radeon RX 9000 enfrentan un aumento de precios en enero de 2027 a medida que los costos de la memoria GDDR6 aumentan aproximadamente un 20%, hasta $ 60 Wccftech",
-      "resumen_largo": "Las GPU AMD Radeon RX 9000 enfrentan un aumento de precios en enero de 2027 a medida que los costos de la memoria GDDR6 aumentan aproximadamente un 20%, hasta $ 60 Wccftech",
-      "texto_original": "AMD Radeon RX 9000 GPUs Face A January 2027 Price Hike as GDDR6 Memory Costs Rise About 20%, Up to $60 Wccftech",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.888Z",
-        "index": 27,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "en",
-        "categoria": "inteligencia_artificial",
-        "categorias_secundarias": [
-          "semiconductores",
-          "moviles",
-          "hardware"
-        ],
-        "category_scores": {
-          "inteligencia_artificial": 1,
-          "semiconductores": 1,
-          "moviles": 1,
-          "hardware": 1,
-          "tecnologia": 1
-        },
-        "entidades": [
-          "AMD",
-          "Wccftech"
-        ],
-        "cifras_detectadas": [
-          "9000",
-          "2027",
-          "20%",
-          "$ 60",
-          "6 M",
-          "$60"
-        ],
-        "content_type": "news",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 25,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 87,
-        "relevancia": 67,
-        "confiabilidad_fuente": 50,
-        "readability": {
-          "words": 89,
-          "sentences": 1,
-          "average_words_per_sentence": 89
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 69.75
-    },
-    {
-      "id": "f3a14a82ca40a9c6",
-      "fuente_id": "bbc_mundo",
-      "fuente_nombre": "BBC Mundo",
-      "tipo": "rss_web",
-      "subtipo": "medio_generalista",
-      "grupo_fuente": "bbc",
-      "nivel_fuente": "medio_profesional",
-      "categoria": "actualidad",
+      "categoria": "software_internet",
       "idioma_original": "es",
-      "prioridad_fuente": 5,
+      "prioridad_fuente": 4,
       "analizar": true,
       "resumir": true,
-      "titulo": "Llegué a tener tanto dolor por mi endometriosis que pedí la eutanasia en Colombia",
-      "titulo_original": "Llegué a tener tanto dolor por mi endometriosis que pedí la eutanasia en Colombia",
-      "enlace": "https://www.bbc.com/mundo/articles/cr1ewj62n0eeo?at_medium=RSS&at_campaign=rss",
-      "fecha": "2026-12-16T12:22:28.000Z",
-      "resumen_corto": "Casi nadie tomó en serio el dolor de Melisa Gaona.",
-      "resumen_largo": "Casi nadie tomó en serio el dolor de Melisa Gaona. En más de una ocasión, los médicos la rechazaron en urgencias, insistiendo en que la punzada en la pelvis no ponía en peligro su vida. Durante 20 años, Melisa fue de un médico a otro en su Colombia natal, pero los calambres abdominales, la hinchazón y los períodos menstruales dolorosos empeoraban cada vez más.",
-      "texto_original": "Casi nadie tomó en serio el dolor de Melisa Gaona. En más de una ocasión, los médicos la rechazaron en urgencias, insistiendo en que la punzada en la pelvis no ponía en peligro su vida. Durante 20 años, Melisa fue de un médico a otro en su Colombia natal, pero los calambres abdominales, la hinchazón y los períodos menstruales dolorosos empeoraban cada vez más. \"Desde pequeña no sabía lo que tenía\", le cuenta Melisa, de 26 años, al Servicio Mundial de la BBC. \"El dolor, los vómitos, el dolor al orinar... Siempre me decían que no era nada, que estaba exagerando\". Decenas de visitas a cuidados intensivos, innumerables medicamentos y siete operaciones no lograron aliviar los síntomas de Melisa, que se atribuyeron primero a una apendicitis, luego a un desequilibrio hormonal y más adelante a un cáncer. Finalmente, una operación exploratoria reveló endometriosis severa. Esta afección crónica e incurable se produce cuando tejido similar al revestimiento del útero crece en otras partes del cuerpo. Para Melisa, ni el diagnóstico ni las múltiples intervenciones posteriores aliviaron los episodios de dolor que seguían paralizando su vida.",
+      "titulo": "Ya es oficial: Europa cambia las normas y, antes del 24 de diciembre de 2026, los españoles llevarán el DNI, el carnet de conducir y documentos oficiales en una cartera digital en el móvil",
+      "titulo_original": "Ya es oficial: Europa cambia las normas y, antes del 24 de diciembre de 2026, los españoles llevarán el DNI, el carnet de conducir y documentos oficiales en una cartera digital en el móvil - Genbeta",
+      "enlace": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPSFA2UFRPQkNsUTJpMFN4QzNrQnJUV3ZwSVRCYXFlZ1hEVXBUZlhEdXFHcXVGTGRsNWNLTjV5c20yc0lPeTJ4d2NiM3VidWduWDlsRHZybFNuYVhIWnRrR0M5dnpqVWhuR3BFRnM3cE1nY3FJUHUxclVQZVNnRXBaZHRITUdTd3V4TzBEbWNoa2NnR0IwTUstUUI0NnRsUzVUSV9LYWxHemhfNXhVbnBQTUM5REFKeUlrSkhZQ2xfNGF4U0RqZVZPWFMyYU1uNktlYlhqUmxrQVN4ZDRrMzhldXR1eFVEYUNZSDh3eTc5WVlwZEdONFRqbHhNVkdQZ9IBgwJBVV95cUxOZHgtVlExRWMyTU5Oak9adUdMNFd5cmxwMlVMTmlEYlc3LXVNb0lta0JaaGFpSGJ0UWlXcjQtYVFseVo3X0VUczZhS2pXc2tFaTNQY3RkYzdZdWp3ejktWUVCZ0FYYnJVeFVzdWlWOFJXUlpWcU01T09ISHdCTGFSbzV2UzVYaUU3ZFNIaWpaYW0wc2NhUDVxM0RTbXJZOVc4Y0FGTFlLWWZfR2QwTHV4Ump1RGtJVlI1YUI3Skc5c1hPREg1MjVEelpTUF9tQzhoZFNhRHFQOXl1VHZVLTQ0QTdQTVVCcnRGUGpsRGVsZmlERU4yanNNLWpDU216dDd3bUJJ?oc=5",
+      "fecha": "2026-12-16T13:02:01.000Z",
+      "resumen_corto": "Ya es oficial: Europa cambia las normas y, antes del 24 de diciembre de 2026, los españoles llevarán el DNI, el carnet de conducir y documentos oficiales en una cartera digital en el móvil Genbeta",
+      "resumen_largo": "Ya es oficial: Europa cambia las normas y, antes del 24 de diciembre de 2026, los españoles llevarán el DNI, el carnet de conducir y documentos oficiales en una cartera digital en el móvil Genbeta",
+      "texto_original": "Ya es oficial: Europa cambia las normas y, antes del 24 de diciembre de 2026, los españoles llevarán el DNI, el carnet de conducir y documentos oficiales en una cartera digital en el móvil Genbeta",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.878Z",
-        "index": 14,
+        "processed_at": "2026-12-17T00:50:07.775Z",
+        "index": 23,
+        "resumen": {
+          "generado": true,
+          "origen": "translated"
+        },
+        "idioma_detectado": "es",
+        "idioma_original": "es",
+        "categoria": "vehiculos_energia",
+        "categorias_secundarias": [
+          "inteligencia_artificial"
+        ],
+        "category_scores": {
+          "vehiculos_energia": 2,
+          "inteligencia_artificial": 1
+        },
+        "entidades": [
+          "Genbeta"
+        ],
+        "cifras_detectadas": [
+          "2026"
+        ],
+        "content_type": "report",
+        "clickbait": {
+          "detected": false,
+          "score": 0,
+          "signals": []
+        },
+        "spam": {
+          "detected": false,
+          "score": 0,
+          "signals": [],
+          "url_count": 0
+        },
+        "calidad": 80,
+        "relevancia": 63,
+        "confiabilidad_fuente": 60,
+        "readability": {
+          "words": 109,
+          "sentences": 1,
+          "average_words_per_sentence": 109
+        },
+        "duplicate": {
+          "detected": false,
+          "type": null,
+          "similarity": 0,
+          "similar_to": null
+        }
+      },
+      "final_score": 68.2
+    },
+    {
+      "id": "4521f4b9367f6e1a",
+      "fuente_id": "ia_dia",
+      "fuente_nombre": "IA al Día",
+      "tipo": "rss_web",
+      "subtipo": "google_news",
+      "grupo_fuente": "ia_general",
+      "nivel_fuente": "agregador",
+      "categoria": "inteligencia_artificial",
+      "idioma_original": "es",
+      "prioridad_fuente": 3,
+      "analizar": true,
+      "resumir": true,
+      "titulo": "Inteligencia Artificial y data center: menos agua y más extractivismo - elDiarioAR.com",
+      "titulo_original": "Inteligencia Artificial y data center: menos agua y más extractivismo - elDiarioAR.com",
+      "enlace": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOVUtfSVRwQzRDb1ZXWl9hZHhKd3R0ZlBEMDlqWnBjbTlwOWZCQlI5NlVwenZZWWhtQ0dtd0lBWHNrTnB6X0F6TGJDZG93VlhFOXlrNmdzcFJfT3paa1BoQVNWTkZONjhOQl9IQUc2bndQMFp6ZUVBRnVqbmtIRHg3VDVad2JjLTI1YTk4SkF0cm5lTWJhY09FNVJuMkcyeUtrZGNMemMwR1RMS1drRHZGbEZCS3ZQYU90LVNUMjZn0gHDAUFVX3lxTFB5QTY3RU51MGRZUjB6LXBudXVRNUwtMGY0WC0zczB0Qjk2b0VrcU9qWWhISFVDZFk3VHJtcFcxQlpULWdDRVhWaC0zbWFreFpoNG1sODdMYWYtMndJbkZGZWk3RTR3MkNFLWFFWHVPNDZiN2tuTnVEWlhTM3ZxRnQ2Ml91dUVCQlRETmJZV2JUU1lyTUV6REc2cG5lbi1kakpnVjVKU0JWQUdfZ3JhZ19XWVFKd3ZwR0hidDEzTERuYURFMA?oc=5",
+      "fecha": "2026-12-13T18:29:48.000Z",
+      "resumen_corto": "Inteligencia Artificial y data center: menos agua y más extractivismo elDiarioAR.com",
+      "resumen_largo": "Inteligencia Artificial y data center: menos agua y más extractivismo elDiarioAR.com",
+      "texto_original": "Inteligencia Artificial y data center: menos agua y más extractivismo elDiarioAR.com",
+      "analisis": {
+        "version": 2,
+        "processed_at": "2026-12-17T00:50:07.789Z",
+        "index": 42,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -1881,17 +1714,87 @@
         "idioma_detectado": "es",
         "idioma_original": "es",
         "categoria": "inteligencia_artificial",
+        "categorias_secundarias": [],
+        "category_scores": {
+          "inteligencia_artificial": 3
+        },
+        "entidades": [],
+        "cifras_detectadas": [],
+        "content_type": "report",
+        "clickbait": {
+          "detected": false,
+          "score": 0,
+          "signals": []
+        },
+        "spam": {
+          "detected": false,
+          "score": 0,
+          "signals": [],
+          "url_count": 0
+        },
+        "calidad": 83,
+        "relevancia": 58,
+        "confiabilidad_fuente": 63,
+        "readability": {
+          "words": 50,
+          "sentences": 6,
+          "average_words_per_sentence": 8.33
+        },
+        "duplicate": {
+          "detected": false,
+          "type": null,
+          "similarity": 0,
+          "similar_to": null
+        }
+      },
+      "final_score": 68
+    },
+    {
+      "id": "c2bac2a1df66d641",
+      "fuente_id": "wccftech_google",
+      "fuente_nombre": "Wccftech",
+      "tipo": "rss_web",
+      "subtipo": "google_news",
+      "grupo_fuente": "wccftech",
+      "nivel_fuente": "medio_especializado",
+      "categoria": "hardware",
+      "idioma_original": "en",
+      "prioridad_fuente": 4,
+      "analizar": true,
+      "resumir": true,
+      "titulo": "Intel Nova Lake Die Shot revela un chip de 28 núcleos de próxima generación con caché BFC, que combina nodos Intel y TSMC para un rendimiento máximo de escritorio",
+      "titulo_original": "Intel Nova Lake Die Shot Reveals Next-Gen 28-Core Chip With BFC Cache, Mixing Up Intel & TSMC Nodes For Peak Desktop Performance - Wccftech",
+      "enlace": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQd2R5RXJGMF9aNDZLYl8xQ3VRMmhpV1RWUnNFUjJ2aDg1RVBONGhfb2RST3NqYzU1TWduMlp3SFlTM2psU2lhOW5adDFTQ091aFdzVEh6N0k0Y1JObDQzUGhmcTg1dmQxQlJjM01YX2ZJNEVFbEt6WEI3SXVFNGRiQUFiRW5LUHRXODRxdlFlQW9RWV90dXNpbjYyUdIBoAFBVV95cUxPSzdIeTVoUGhvUndOTmNRX1A0bHBYWE9pcVg2N2trNXNxZE9XNENYdTB1YXI0NGJVcTE2YkJuUTN2dzhPTEJJQU9IaGF0bE9hMHNQdE1iTUpFRmVUeWxPalFKY2JrU0lZaW0wMzZTN1E1aDUxamI2bklMdEo4RDczbFN0VWxQWk5NOVEycUVsTTVqQ2h1WnRZeGhlN1pVMnNt?oc=5",
+      "fecha": "2026-12-16T22:10:28.000Z",
+      "resumen_corto": "Intel Nova Lake Die Shot revela un chip de 28 núcleos de próxima generación con caché BFC, que combina nodos Intel y TSMC para un rendimiento máximo de escritorio Wccftech",
+      "resumen_largo": "Intel Nova Lake Die Shot revela un chip de 28 núcleos de próxima generación con caché BFC, que combina nodos Intel y TSMC para un rendimiento máximo de escritorio Wccftech",
+      "texto_original": "Intel Nova Lake Die Shot Reveals Next-Gen 28-Core Chip With BFC Cache, Mixing Up Intel & TSMC Nodes For Peak Desktop Performance Wccftech",
+      "analisis": {
+        "version": 2,
+        "processed_at": "2026-12-17T00:50:07.762Z",
+        "index": 5,
+        "resumen": {
+          "generado": true,
+          "origen": "translated"
+        },
+        "idioma_detectado": "es",
+        "idioma_original": "en",
+        "categoria": "semiconductores",
         "categorias_secundarias": [
-          "moviles",
-          "vehiculos_energia"
+          "hardware",
+          "vehiculos_energia",
+          "tecnologia"
         ],
         "category_scores": {
-          "inteligencia_artificial": 1,
-          "moviles": 1,
-          "vehiculos_energia": 1
+          "semiconductores": 2,
+          "hardware": 1,
+          "vehiculos_energia": 1,
+          "tecnologia": 1
         },
         "entidades": [
-          "BBC"
+          "Intel",
+          "TSMC",
+          "Wccftech"
         ],
         "cifras_detectadas": [],
         "content_type": "news",
@@ -1906,84 +1809,13 @@
           "signals": [],
           "url_count": 0
         },
-        "calidad": 84,
-        "relevancia": 55,
-        "confiabilidad_fuente": 70,
+        "calidad": 82,
+        "relevancia": 67,
+        "confiabilidad_fuente": 50,
         "readability": {
-          "words": 197,
-          "sentences": 14,
-          "average_words_per_sentence": 14.07
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 68.9
-    },
-    {
-      "id": "88e48d2aa5162f35",
-      "fuente_id": "huawei_google",
-      "fuente_nombre": "Huawei Central",
-      "tipo": "rss_web",
-      "subtipo": "google_news",
-      "grupo_fuente": "huawei",
-      "nivel_fuente": "agregador",
-      "categoria": "moviles",
-      "idioma_original": "en",
-      "prioridad_fuente": 4,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "Honor Magic 9 Lite obtiene otra certificación antes de su debut global en 2027",
-      "titulo_original": "Honor Magic 9 Lite clears another certification ahead of 2027 global debut - Huawei Central",
-      "enlace": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBGRzVBd0ZoOUg3SVZLWEJyM0xUdHUzUV9Zd2otbVpBMXZMT2NOVHhTdkM0dHVjTk90VlNPdGNXYkl1RzNuR0dUUVdkSV9HdGF5S2JtbjhacXE5azVxWHZ5ZUhZT1ZKU2RsMVhuSzB1a2tFVV91S2VwczR30gF_QVVfeXFMUE1oRmNWWGRrSzQ2dThPY1BkOEMwTjhXMDVXNFhGdHVuQ1poYS1pTnJCT19iM3hQTjV2empZM3NVUlBXUXZFZXJtV1FNZHIxODV6M1VlMXRwQjVpQnBFbVVMR0tzbnBUaXU5TGg0Wl9heE5YQlRRbmRjSW1TVDk1TQ?oc=5",
-      "fecha": "2026-12-15T06:31:45.000Z",
-      "resumen_corto": "Honor Magic 9 Lite obtiene otra certificación antes de su debut global en 2027 Huawei Central",
-      "resumen_largo": "Honor Magic 9 Lite obtiene otra certificación antes de su debut global en 2027 Huawei Central",
-      "texto_original": "Honor Magic 9 Lite clears another certification ahead of 2027 global debut Huawei Central",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.897Z",
-        "index": 41,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "en",
-        "categoria": "moviles",
-        "categorias_secundarias": [],
-        "category_scores": {
-          "moviles": 2
-        },
-        "entidades": [
-          "Huawei",
-          "Honor"
-        ],
-        "cifras_detectadas": [
-          "2027"
-        ],
-        "content_type": "news",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 87,
-        "relevancia": 60,
-        "confiabilidad_fuente": 53,
-        "readability": {
-          "words": 58,
+          "words": 112,
           "sentences": 1,
-          "average_words_per_sentence": 58
+          "average_words_per_sentence": 112
         },
         "duplicate": {
           "detected": false,
@@ -1992,7 +1824,7 @@
           "similar_to": null
         }
       },
-      "final_score": 67.7
+      "final_score": 68
     },
     {
       "id": "1798c7a06bc85f60",
@@ -2016,8 +1848,8 @@
       "texto_original": "Devices TechInsights",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.900Z",
-        "index": 46,
+        "processed_at": "2026-12-17T00:50:07.789Z",
+        "index": 43,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -2087,8 +1919,8 @@
       "texto_original": "The judgement bubble OpenAI",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.894Z",
-        "index": 35,
+        "processed_at": "2026-12-17T00:50:07.787Z",
+        "index": 36,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -2134,77 +1966,6 @@
       "final_score": 67.35
     },
     {
-      "id": "b12b3e92b6015262",
-      "fuente_id": "xataka_google",
-      "fuente_nombre": "Xataka",
-      "tipo": "rss_web",
-      "subtipo": "google_news",
-      "grupo_fuente": "xataka",
-      "nivel_fuente": "medio_especializado",
-      "categoria": "tecnologia",
-      "idioma_original": "es",
-      "prioridad_fuente": 4,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "ChatGPT reserva Skydive para quienes más pagan: Google ya ofrece gratis su alternativa en Gemini",
-      "titulo_original": "ChatGPT reserva Skydive para quienes más pagan: Google ya ofrece gratis su alternativa en Gemini - Xataka",
-      "enlace": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0VWaW1RX0hSODhpWFVEblp6U045UlJtamRXSlRxbWdfSm9UMDdZRWRwVnR0VWU5MXZpSEd2UUxLbjIwVzYyT1FjdnJoTXlKOGtNdS1Kc3pTTzgwa1JhMXJ1dWZZdkRiNGtQalNyeHBpLW5NTnlpTmdvUURURVA5bVU4Skl2UnNfY0daMXNQOGlCUUVxY21VWG1tdmhncGo0Y0pUd3BET2pON2hSRDRUX3YwaElPUUVTZzRZQW00RdIBxAFBVV95cUxOTmtMcHhrcW1HMGVPRExENlNmeHlnTzljeDhETWhkRGxKR0xua1FZLWY1aWhPQkg2dHNTek40TFRQbXM5S3Bad1AzMHk4Y0RBLWhGN0FSXzNicXV2SlhwdkNkd3lydnpjbGRiQXRtMEZQVHJ5MEFOWF83UXlsdm5VUnV4OUdack5rSDI5RHN3SVN4RHg4UG90OGlRNFdoSmNwLW5IaENjdERJNUd1VW1XLXRoRldBUk90RTFHeW1zU0VTNDZT?oc=5",
-      "fecha": "2026-12-16T10:30:00.000Z",
-      "resumen_corto": "ChatGPT reserva Skydive para quienes más pagan: Google ya ofrece gratis su alternativa en Gemini Xataka",
-      "resumen_largo": "ChatGPT reserva Skydive para quienes más pagan: Google ya ofrece gratis su alternativa en Gemini Xataka",
-      "texto_original": "ChatGPT reserva Skydive para quienes más pagan: Google ya ofrece gratis su alternativa en Gemini Xataka",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.884Z",
-        "index": 21,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "es",
-        "categoria": "inteligencia_artificial",
-        "categorias_secundarias": [],
-        "category_scores": {
-          "inteligencia_artificial": 3
-        },
-        "entidades": [
-          "Google",
-          "Gemini",
-          "ChatGPT",
-          "Xataka"
-        ],
-        "cifras_detectadas": [],
-        "content_type": "news",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 82,
-        "relevancia": 65,
-        "confiabilidad_fuente": 50,
-        "readability": {
-          "words": 64,
-          "sentences": 1,
-          "average_words_per_sentence": 64
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 67.2
-    },
-    {
       "id": "d44013abc5c6046c",
       "fuente_id": "huawei_google",
       "fuente_nombre": "Huawei Central",
@@ -2221,13 +1982,13 @@
       "titulo_original": "Huawei foresees 10x Ascend AI chip sales in next 5 years amid US curbs - Huawei Central",
       "enlace": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93NEwwRHJjdnRZVDhLSnU4M3RMTmxLLVU5Sk5MMU1QMzFGeTViRm1GQlB3eG1Bc0hhZ1pXdkVNbHVZaTdMQjhfLVRzWmxMc2hYT2JBeDBGRk9kR25KZWxtY3J6ejc1R0hObmpzSTg3Y9IBdEFVX3lxTE9uTHBsTUlCV3U3THp5Nk12VmJ0OXVGQ09nN2E4cENpVDgzNnBhMy02UWNERk1iVjI3RC03blQ1blZ0T2Qtc2xLbEpicW8tRENqVHE3ZklET24xemtCT3pwVDl1UHRYUUtvTnpDWVpuUW1BV1Ns?oc=5",
       "fecha": "2026-12-14T07:46:19.000Z",
-      "resumen_corto": "Huawei prevé 10 veces más ventas de chips Ascend AI en los próximos cinco años en medio de restricciones en EE.UU.",
-      "resumen_largo": "Huawei prevé 10 veces más ventas de chips Ascend AI en los próximos cinco años en medio de restricciones en EE.UU.",
+      "resumen_corto": "Huawei prevé que las ventas de chips Ascend AI se multiplicarán por 10 en los próximos cinco años en medio de las restricciones de EE.",
+      "resumen_largo": "Huawei prevé que las ventas de chips Ascend AI se multiplicarán por 10 en los próximos cinco años en medio de las restricciones de EE.",
       "texto_original": "Huawei foresees 10x Ascend AI chip sales in next 5 years amid US curbs Huawei Central",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.899Z",
-        "index": 44,
+        "processed_at": "2026-12-17T00:50:07.789Z",
+        "index": 41,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -2236,15 +1997,15 @@
         "idioma_original": "en",
         "categoria": "semiconductores",
         "categorias_secundarias": [
+          "vehiculos_energia",
           "inteligencia_artificial",
-          "moviles",
-          "vehiculos_energia"
+          "moviles"
         ],
         "category_scores": {
           "semiconductores": 2,
+          "vehiculos_energia": 2,
           "inteligencia_artificial": 1,
-          "moviles": 1,
-          "vehiculos_energia": 1
+          "moviles": 1
         },
         "entidades": [
           "Huawei"
@@ -2266,9 +2027,9 @@
         "relevancia": 62,
         "confiabilidad_fuente": 53,
         "readability": {
-          "words": 64,
-          "sentences": 7,
-          "average_words_per_sentence": 9.14
+          "words": 70,
+          "sentences": 5,
+          "average_words_per_sentence": 14
         },
         "duplicate": {
           "detected": false,
@@ -2301,8 +2062,8 @@
       "texto_original": "José Ángel Cuadrado, experto en tecnología: \"SEUR ha confirmado a sus usuarios un robo de datos con información sensible de clientes el 11 de diciembre. Hay que estar muy atentos en las próximas semanas\" COPE",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.870Z",
-        "index": 7,
+        "processed_at": "2026-12-17T00:50:07.769Z",
+        "index": 16,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -2351,6 +2112,156 @@
       "final_score": 65.55
     },
     {
+      "id": "10d4b7c0c5ad0ca1",
+      "fuente_id": "xataka_google",
+      "fuente_nombre": "Xataka",
+      "tipo": "rss_web",
+      "subtipo": "google_news",
+      "grupo_fuente": "xataka",
+      "nivel_fuente": "medio_especializado",
+      "categoria": "tecnologia",
+      "idioma_original": "es",
+      "prioridad_fuente": 4,
+      "analizar": true,
+      "resumir": true,
+      "titulo": "La conducción autónoma de Tesla en Europa es un brindis al sol",
+      "titulo_original": "La conducción autónoma de Tesla en Europa es un brindis al sol - Xataka",
+      "enlace": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSWdtTDhCQ3RKTkFuSllCaVdpZUI0UkFwczJ2TERpUzd5QThvT05LTkg2MUtjc1pWblRrODhUbm5kcHJ3UjZBOVJmS0pfVmVnSlhMRGtseGZjYUhEZ3M4aTdHSVhfWkxQZ1NJZ25XWnNDR1JHSmRoWXdCbU1pQ2sxdUI2d3rSAYoBQVVfeXFMTW12LUFaNDdHUlh4LWlUNWVjZHhJaGhJbmFnaHc5MW5QU1B4NUJ3Sk5DNG81RTdpaWh2bzNveW5mbW40UldYVnZHZmM2TzdzQXNuVnBmdDc3b1M1SkVFaU41d0puZEM3WVRpT0VwNlNlU0JxQ3h3anY0XzFRblZmbGtfcGxTYVZxajJR?oc=5",
+      "fecha": "2026-12-16T20:01:58.000Z",
+      "resumen_corto": "La conducción autónoma de Tesla en Europa es un brindis al sol Xataka",
+      "resumen_largo": "La conducción autónoma de Tesla en Europa es un brindis al sol Xataka",
+      "texto_original": "La conducción autónoma de Tesla en Europa es un brindis al sol Xataka",
+      "analisis": {
+        "version": 2,
+        "processed_at": "2026-12-17T00:50:07.763Z",
+        "index": 7,
+        "resumen": {
+          "generado": true,
+          "origen": "translated"
+        },
+        "idioma_detectado": "es",
+        "idioma_original": "es",
+        "categoria": "vehiculos_energia",
+        "categorias_secundarias": [],
+        "category_scores": {
+          "vehiculos_energia": 2
+        },
+        "entidades": [
+          "Tesla",
+          "Xataka"
+        ],
+        "cifras_detectadas": [],
+        "content_type": "news",
+        "clickbait": {
+          "detected": false,
+          "score": 0,
+          "signals": []
+        },
+        "spam": {
+          "detected": false,
+          "score": 0,
+          "signals": [],
+          "url_count": 0
+        },
+        "calidad": 82,
+        "relevancia": 60,
+        "confiabilidad_fuente": 50,
+        "readability": {
+          "words": 34,
+          "sentences": 1,
+          "average_words_per_sentence": 34
+        },
+        "duplicate": {
+          "detected": false,
+          "type": null,
+          "similarity": 0,
+          "similar_to": null
+        }
+      },
+      "final_score": 65.2
+    },
+    {
+      "id": "c535d0e80f49d84c",
+      "fuente_id": "wccftech_google",
+      "fuente_nombre": "Wccftech",
+      "tipo": "rss_web",
+      "subtipo": "google_news",
+      "grupo_fuente": "wccftech",
+      "nivel_fuente": "medio_especializado",
+      "categoria": "hardware",
+      "idioma_original": "en",
+      "prioridad_fuente": 4,
+      "analizar": true,
+      "resumir": true,
+      "titulo": "Samsung dice que la DRAM de uso general hará la transición a DDR6 y LPDDR7 para 2030, mientras que la caché KV por sí sola es suficiente para agotar todo el suministro global de DRAM y NAND para 2026-2027",
+      "titulo_original": "Samsung Says General-Purpose DRAM Will Transition to DDR6 & LPDDR7 by 2030 While KV Cache Alone Is Enough To Exhaust The Entire Global DRAM And NAND Supply By 2026–2027 - Wccftech",
+      "enlace": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYVZkd2hrNm1sM2FYa2VaM3AxQnVzRkNOV2djNlU1a1hlTGgzc2hrdTQxTUhQbjl6eEY5Y3ZNS2lhZkc4NFBORmd4THUxZHktRDItR3QzdlV2UVFvR2JmVkZ2TEhQb0k2d0ZyRTZpMFE5WlFUUjhRZFBMMmx1ZkhKQ3o5MDFiTi00d0N2T9IBkgFBVV95cUxOQUxPQjFZTXp5aDhNM25mdUFzN2Z1RUtLRW1QYVRSUnZheDY2NDFPbkNmOU1jQUtjWDJtTVRYTzJ6VTJwVWdibk9YdWFGRlBzcHRmYWdlMG5vT3lCYmwySkphdzIzVTh3ZU9lSnJiS2x0UGhxUDF3MXNUNGEybnNPX1RabUFJSE1ndFJSZFNCSlF3QQ?oc=5",
+      "fecha": "2026-12-16T17:20:17.000Z",
+      "resumen_corto": "Samsung dice que la DRAM de uso general hará la transición a DDR6 y LPDDR7 para 2030, mientras que la caché KV por sí sola es suficiente para agotar todo el suministro global de DRAM y NAND para 2026-2027 Wccftech",
+      "resumen_largo": "Samsung dice que la DRAM de uso general hará la transición a DDR6 y LPDDR7 para 2030, mientras que la caché KV por sí sola es suficiente para agotar todo el suministro global de DRAM y NAND para 2026-2027 Wccftech",
+      "texto_original": "Samsung Says General-Purpose DRAM Will Transition to DDR6 & LPDDR7 by 2030 While KV Cache Alone Is Enough To Exhaust The Entire Global DRAM And NAND Supply By 2026–2027 Wccftech",
+      "analisis": {
+        "version": 2,
+        "processed_at": "2026-12-17T00:50:07.767Z",
+        "index": 13,
+        "resumen": {
+          "generado": true,
+          "origen": "translated"
+        },
+        "idioma_detectado": "es",
+        "idioma_original": "en",
+        "categoria": "semiconductores",
+        "categorias_secundarias": [
+          "hardware",
+          "tecnologia"
+        ],
+        "category_scores": {
+          "semiconductores": 3,
+          "hardware": 1,
+          "tecnologia": 1
+        },
+        "entidades": [
+          "Samsung",
+          "Wccftech"
+        ],
+        "cifras_detectadas": [
+          "2030",
+          "2026",
+          "2027",
+          "7 b",
+          "2030 W",
+          "2027 W"
+        ],
+        "content_type": "news",
+        "clickbait": {
+          "detected": false,
+          "score": 0,
+          "signals": []
+        },
+        "spam": {
+          "detected": false,
+          "score": 0,
+          "signals": [],
+          "url_count": 0
+        },
+        "calidad": 72,
+        "relevancia": 67,
+        "confiabilidad_fuente": 50,
+        "readability": {
+          "words": 136,
+          "sentences": 1,
+          "average_words_per_sentence": 136
+        },
+        "duplicate": {
+          "detected": false,
+          "type": null,
+          "similarity": 0,
+          "similar_to": null
+        }
+      },
+      "final_score": 64.5
+    },
+    {
       "id": "fc54f7afd0dbf9ef",
       "fuente_id": "huawei_google",
       "fuente_nombre": "Huawei Central",
@@ -2372,8 +2283,8 @@
       "texto_original": "Huawei trademarks Nova View, confirming an affordable wide phone Huawei Central",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.898Z",
-        "index": 43,
+        "processed_at": "2026-12-17T00:50:07.788Z",
+        "index": 40,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -2419,78 +2330,7 @@
       "final_score": 63.95
     },
     {
-      "id": "4a0acaca77071d85",
-      "fuente_id": "google_news_es",
-      "fuente_nombre": "Google News ES",
-      "tipo": "rss_web",
-      "subtipo": "google_news",
-      "grupo_fuente": "google_news",
-      "nivel_fuente": "agregador",
-      "categoria": "tecnologia",
-      "idioma_original": "es",
-      "prioridad_fuente": 3,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "Miguel G. De Blas, experto tecnológico: \"Samsung se va a hinchar a vender este dispositivo de cara a Navidades\" - MARCA",
-      "titulo_original": "Miguel G. De Blas, experto tecnológico: \"Samsung se va a hinchar a vender este dispositivo de cara a Navidades\" - MARCA",
-      "enlace": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMVBSeEJ2VUNCcTRFYlJXVkxKNVh0bE5oeEN4QU1HbUFCWWlXNl8wOUNoS0x3ZnFaWlVzNkNVTm1UQkg4T0NIOFBtSXhtbEEwZk1ZM3JyejdaVFpTNWltdnJtT3ZEeGtKN2VZSk1mVnk3TWE4N2xGWWNBU1ZLX1RlVmhlSjZtbDJ5ZUNpZWZLVlBtVlFDb1YxV1M5R2pKN3VLWnoyRE5ZdkhPRmE1UHdZQ1RVT19TckFZTjAyRWw4QmJ6dzJYMDQ1SjZvbznSAcwBQVVfeXFMTlJSaDJTUGY3ZmtCbzVxSkNmNEEyRUNpeEJsU3dCbWdwQk94eTZTN3lUQTl1VkdUX3JqQ1lNelFjMjNVYUE2ejZaQVJ2eTJCeURKdW9GbDZ2Mlk0c28zMkNvbGlfdUp6OU1kVUl0MFVLTEZqVGhBMGpRWmxxYThWOVNqcEhPODhveHNHMk8zN3V3cktWbHV5djN1SXR4a3FweXNFc2JKbVpJSzJuQXpDOHVVUmotei1jcW5kTVNRYXdWOEtkUjR1bG9sNXd0?oc=5",
-      "fecha": "2026-12-16T16:45:14.000Z",
-      "resumen_corto": "De Blas, experto tecnológico: \"Samsung se va a hinchar a vender este dispositivo de cara a Navidades\" MARCA",
-      "resumen_largo": "De Blas, experto tecnológico: \"Samsung se va a hinchar a vender este dispositivo de cara a Navidades\" MARCA",
-      "texto_original": "Miguel G. De Blas, experto tecnológico: \"Samsung se va a hinchar a vender este dispositivo de cara a Navidades\" MARCA",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.869Z",
-        "index": 6,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "es",
-        "categoria": "vehiculos_energia",
-        "categorias_secundarias": [
-          "tecnologia"
-        ],
-        "category_scores": {
-          "vehiculos_energia": 1,
-          "tecnologia": 1
-        },
-        "entidades": [
-          "Samsung"
-        ],
-        "cifras_detectadas": [],
-        "content_type": "news",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 80,
-        "relevancia": 55,
-        "confiabilidad_fuente": 53,
-        "readability": {
-          "words": 58,
-          "sentences": 4,
-          "average_words_per_sentence": 14.5
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 63.25
-    },
-    {
-      "id": "503371a1a67571a4",
+      "id": "5498ad57d7dfcf87",
       "fuente_id": "xataka_google",
       "fuente_nombre": "Xataka",
       "tipo": "rss_web",
@@ -2502,16 +2342,16 @@
       "prioridad_fuente": 4,
       "analizar": true,
       "resumir": true,
-      "titulo": "Con la IA no solo se están acelerando los ciberataques, también ha ayudado a saltarse la protección anticopia del HDMI",
-      "titulo_original": "Con la IA no solo se están acelerando los ciberataques, también ha ayudado a saltarse la protección anticopia del HDMI - Xataka",
-      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaDU2QUNMQ0ZQWXEtWmdxakJISUZoNmJqdEVuRmlCa2hzekI4SG5GUGw2WkVmdG4zVUdJLTgtTDh5UVFHaFkyT3ZiTkFYZzl5YWZvY2M1T3d6VjZ2TnV5bGY5MGhVSlVZemhtYlZyT29zOFYwZVlBMWx3WGZMcnFzLUNPRFRGYTIxM0sxQUhWRVd4QmU4b1I5a1VHcGtTY0E5T19kaTVhQlF0UGhfZVc4WW03RkkyMkRtYlVoT2V2aHMwekJhSHfSAcsBQVVfeXFMUHhnZk1KUGwxc18wa1dVVEZockpyeGFZN05kaGN3RTVHNUZROUV6Nk1QOVlsWlRmVlpZbzlWNjJEMUtFakdfYl9RV1hNTlpZWlZObUFKWjlrSndNbWM4dC1KTkFJdk9OYXNFejdsb21uRGtDbEk4QXZ1MWdsdFgzUTUzZm9Hb29tR0VhamxmTGFsWERCQmk4RTYzbjdtb25lNm9yQ0k3RWc5S3h1ZnNsQTY1RU04eUNKYV9oQmJha0NSYjhBQnF0T1hWSm8?oc=5",
-      "fecha": "2026-12-16T17:10:00.000Z",
-      "resumen_corto": "Con la IA no solo se están acelerando los ciberataques, también ha ayudado a saltarse la protección anticopia del HDMI Xataka",
-      "resumen_largo": "Con la IA no solo se están acelerando los ciberataques, también ha ayudado a saltarse la protección anticopia del HDMI Xataka",
-      "texto_original": "Con la IA no solo se están acelerando los ciberataques, también ha ayudado a saltarse la protección anticopia del HDMI Xataka",
+      "titulo": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción”",
+      "titulo_original": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción” - Xataka",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZE9aVV9zUG8xSEhNRXdGZ2RsQ0U3d2dEU29qWFJzc3BTY1Fvb0FMdG85dXQwR0o5dTliWWJaT2p5QjNFUUxBOXEyczI2elVGSVgtUEROdjZ1cHVkOXRaYW5ZZGVEYktFS2x6dF9saUNwTm9vSDRJLWY3blAxZFIxMjdGYnVwaEVzQy11ay1KRDBON0FHRkxfNi14NWtvYmxPdW9UeVcwMENMdTVmWFZUSENHX2FiV0hkMXBTYTNtdUR0NXJvbm1wSThlaXE3ZG5PMzI4VWthZ9IB3AFBVV95cUxNRlp2Wkh0MnFOaDBqNXEyMThwbDltRmFWR3BDQVl6eEJqWFotSjFxdm81cFZyeGhaZ0lNWnF4UGw5UVJJY3JjTS1ONkphQzBncERBNFd6ZGZuX29QN2tWaHNhRXZZX2lHNUs3WC12MEF1dUZMZHNDcUo5NmhaWFVHXzZCbHhNa1VoYnJOQThXOXBqLVRjM0I5c2RCTV9UbFRLYy1vM2ZUeEhLX2FWOTgtR25UT1EyY3Fkc2xYT0tleGN5Z2c4QTNIZUlOOXFJTndfaUNzWWxYb0VPWTdQ?oc=5",
+      "fecha": "2026-12-16T22:39:35.000Z",
+      "resumen_corto": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción” Xataka",
+      "resumen_largo": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción” Xataka",
+      "texto_original": "“Comenzó este verano”: cofundador de Anthropic dice que la singularidad ya está aquí mientras la academia lo llama “ciencia ficción” Xataka",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.869Z",
+        "processed_at": "2026-12-17T00:50:07.761Z",
         "index": 4,
         "resumen": {
           "generado": true,
@@ -2520,77 +2360,12 @@
         "idioma_detectado": "es",
         "idioma_original": "es",
         "categoria": "inteligencia_artificial",
-        "categorias_secundarias": [],
-        "category_scores": {
-          "inteligencia_artificial": 1
-        },
-        "entidades": [
-          "Xataka"
+        "categorias_secundarias": [
+          "tecnologia"
         ],
-        "cifras_detectadas": [],
-        "content_type": "news",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 82,
-        "relevancia": 55,
-        "confiabilidad_fuente": 50,
-        "readability": {
-          "words": 69,
-          "sentences": 1,
-          "average_words_per_sentence": 69
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 63.2
-    },
-    {
-      "id": "470e0c10bcc99c1f",
-      "fuente_id": "xataka_google",
-      "fuente_nombre": "Xataka",
-      "tipo": "rss_web",
-      "subtipo": "google_news",
-      "grupo_fuente": "xataka",
-      "nivel_fuente": "medio_especializado",
-      "categoria": "tecnologia",
-      "idioma_original": "es",
-      "prioridad_fuente": 4,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "Qué son los VEEF, los coches de combustión que el Parlamento Europeo quiere contar como \"cero emisiones\"",
-      "titulo_original": "Qué son los VEEF, los coches de combustión que el Parlamento Europeo quiere contar como \"cero emisiones\" - Xataka",
-      "enlace": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPR2VGbVQ4Qk5vMjFUU2dMQTlicnN2eDY3Y1ZUS2RyT0lQZXh6bEdneU5rOTZzRFFHMjJYNlNZejJOdkdHTUFiX2l3SEZiVWktV1ROU3Y5WVdVQ25hZXRDSzlLYlhOSVV3MVRzLVJSdGZVUHM3S3hmakZMN2RidnVIaEw0QXlWYUlSOTduYmN1dEZFRTh5V2pyeEN3dUJTYzhsRDJWLUdvaWVoX1JmZnFLdU1CZFlhUm_SAbwBQVVfeXFMUDJlT3l0X1dNN2p0c0hPb1Nrd0lKdUtmaC1tdnlzQkhjdV9WM3FuZ2NXVDJULVdQX3lTMk1BXzIxZ3JsM0puZU9FTG9XT2swSk81aEUxU0p4dkRyc000OWFYaVUwbUZYRTVrS3FjM0dWZHJCc3ZOc1BDZnJ4SjJpbm13elNwbTY3VDlkaEFOSkwwUXNUX0ZnTXE5cVIwYlNiUGVVUUpVdEVBZDFhTnMyNzA4Y0p1d2xYUFdiWUM?oc=5",
-      "fecha": "2026-12-16T15:36:21.000Z",
-      "resumen_corto": "Qué son los VEEF, los coches de combustión que el Parlamento Europeo quiere contar como \"cero emisiones\" Xataka",
-      "resumen_largo": "Qué son los VEEF, los coches de combustión que el Parlamento Europeo quiere contar como \"cero emisiones\" Xataka",
-      "texto_original": "Qué son los VEEF, los coches de combustión que el Parlamento Europeo quiere contar como \"cero emisiones\" Xataka",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.871Z",
-        "index": 8,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "es",
-        "categoria": "vehiculos_energia",
-        "categorias_secundarias": [],
         "category_scores": {
-          "vehiculos_energia": 2
+          "inteligencia_artificial": 2,
+          "tecnologia": 1
         },
         "entidades": [
           "Xataka"
@@ -2626,6 +2401,142 @@
       "final_score": 63.2
     },
     {
+      "id": "a26d2df1237f79dc",
+      "fuente_id": "xataka_google",
+      "fuente_nombre": "Xataka",
+      "tipo": "rss_web",
+      "subtipo": "google_news",
+      "grupo_fuente": "xataka",
+      "nivel_fuente": "medio_especializado",
+      "categoria": "tecnologia",
+      "idioma_original": "es",
+      "prioridad_fuente": 4,
+      "analizar": true,
+      "resumir": true,
+      "titulo": "Algunos modelos de IA no han llegado al público. Una demanda alerta de que eluden controles y coordinan ciberataques",
+      "titulo_original": "Algunos modelos de IA no han llegado al público. Una demanda alerta de que eluden controles y coordinan ciberataques - Xataka",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWVlYN2xRelB5UlRfeENqYWQyVk9hSDdybGgxVFR2TFpmWVAyX0lCMWNLZHQ5aWZSUzBNSE1fTGZWLTU2RkcwUU9nUWhmLVhNRDc4bjVpZ2dIUnBCMDNYVmR6V2pRNDY3M2htQUlEMFZrWFFMWnRMZGJwM0pvV2xaNXllZGRYYjRybkNnTU4tQldLTHZDNGFfSGstVVJ5UTl6VzZiVDkwamhRRlNGcmZaV2NDVHZ4a01sVENHa3R6U0puSHZlOU5BbkxLZ0lXendqejY4blVjd9IB3AFBVV95cUxQQ1F6ZS1PMW5hanI2WGJOdnp1OTNOSFF6SlVzVG9lTnp3bmRYejVnZm40MDRCSnpBZUxraWZWUDF1OWVfSVY0M1BOUXBUT1F1NzA4a2pBOTBtM2h5U0kySEI3VTJ0cGtfeFJ0aVV3VUVUbmpGcUtyX2tUR0VuZHVuX0dRcml1dnNCa1JldENPc2NRXzcxTEduV2tMSVZSR190WTdUa1BOMEFNR1VVWTY5dUcxZGI5eDZwLVYxcmFoSzFseG5UbmczdS1yYUJtc200dS1kZTFNMVctcGl0?oc=5",
+      "fecha": "2026-12-16T20:30:05.000Z",
+      "resumen_corto": "Algunos modelos de IA no han llegado al público.",
+      "resumen_largo": "Algunos modelos de IA no han llegado al público. Una demanda alerta de que eluden controles y coordinan ciberataques Xataka",
+      "texto_original": "Algunos modelos de IA no han llegado al público. Una demanda alerta de que eluden controles y coordinan ciberataques Xataka",
+      "analisis": {
+        "version": 2,
+        "processed_at": "2026-12-17T00:50:07.763Z",
+        "index": 6,
+        "resumen": {
+          "generado": true,
+          "origen": "translated"
+        },
+        "idioma_detectado": "es",
+        "idioma_original": "es",
+        "categoria": "inteligencia_artificial",
+        "categorias_secundarias": [],
+        "category_scores": {
+          "inteligencia_artificial": 1
+        },
+        "entidades": [
+          "Xataka"
+        ],
+        "cifras_detectadas": [],
+        "content_type": "news",
+        "clickbait": {
+          "detected": false,
+          "score": 0,
+          "signals": []
+        },
+        "spam": {
+          "detected": false,
+          "score": 0,
+          "signals": [],
+          "url_count": 0
+        },
+        "calidad": 82,
+        "relevancia": 55,
+        "confiabilidad_fuente": 50,
+        "readability": {
+          "words": 60,
+          "sentences": 6,
+          "average_words_per_sentence": 10
+        },
+        "duplicate": {
+          "detected": false,
+          "type": null,
+          "similarity": 0,
+          "similar_to": null
+        }
+      },
+      "final_score": 63.2
+    },
+    {
+      "id": "71415b485cf1e2d5",
+      "fuente_id": "xataka_google",
+      "fuente_nombre": "Xataka",
+      "tipo": "rss_web",
+      "subtipo": "google_news",
+      "grupo_fuente": "xataka",
+      "nivel_fuente": "medio_especializado",
+      "categoria": "tecnologia",
+      "idioma_original": "es",
+      "prioridad_fuente": 4,
+      "analizar": true,
+      "resumir": true,
+      "titulo": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas",
+      "titulo_original": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas - Xataka",
+      "enlace": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbUNBYUpBTURjWmU0ZGdqbFA0cnRJaFNqY3Nsdk1JRXM4WmtOY0V1NUhGQUg3X0dkRjJZVHVaVGRDVDVRSEJhMmozYVJ5Z1QwUUZDczcwU25pS0pWLWVPZzB2OGxCeVNXYjJtblpKRHNFWUp3aTVOYkNrVlN5bnN6NUp2SFBKMjZLd1pRaGtDOGtyOFFVR2JJc3I0eGZfRmNlXy1SbU9RMG43bnFqR0ZBVEFRemZXbWZ1S3c?oc=5",
+      "fecha": "2026-12-16T19:49:00.000Z",
+      "resumen_corto": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas Xataka",
+      "resumen_largo": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas Xataka",
+      "texto_original": "Aena y SEUR confirman incidentes de seguridad en plena oleada de ciberataques contra empresas españolas Xataka",
+      "analisis": {
+        "version": 2,
+        "processed_at": "2026-12-17T00:50:07.764Z",
+        "index": 9,
+        "resumen": {
+          "generado": true,
+          "origen": "translated"
+        },
+        "idioma_detectado": "es",
+        "idioma_original": "es",
+        "categoria": "software_internet",
+        "categorias_secundarias": [],
+        "category_scores": {
+          "software_internet": 1
+        },
+        "entidades": [
+          "Xataka"
+        ],
+        "cifras_detectadas": [],
+        "content_type": "news",
+        "clickbait": {
+          "detected": false,
+          "score": 0,
+          "signals": []
+        },
+        "spam": {
+          "detected": false,
+          "score": 0,
+          "signals": [],
+          "url_count": 0
+        },
+        "calidad": 82,
+        "relevancia": 55,
+        "confiabilidad_fuente": 50,
+        "readability": {
+          "words": 59,
+          "sentences": 1,
+          "average_words_per_sentence": 59
+        },
+        "duplicate": {
+          "detected": false,
+          "type": null,
+          "similarity": 0,
+          "similar_to": null
+        }
+      },
+      "final_score": 63.2
+    },
+    {
       "id": "50c0293ea1ac1705",
       "fuente_id": "genbeta_google",
       "fuente_nombre": "Genbeta",
@@ -2647,7 +2558,7 @@
       "texto_original": "Salvador, electricista: \"La nueva normativa en España va a obligar a cambiar el cuadro eléctrico de las viviendas\" Genbeta",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.896Z",
+        "processed_at": "2026-12-17T00:50:07.788Z",
         "index": 39,
         "resumen": {
           "generado": true,
@@ -2697,43 +2608,44 @@
       "final_score": 63.2
     },
     {
-      "id": "04ecbdf9a1b5c152",
-      "fuente_id": "genbeta_google",
-      "fuente_nombre": "Genbeta",
+      "id": "dec138ff2c2ad65c",
+      "fuente_id": "google_news_es",
+      "fuente_nombre": "Google News ES",
       "tipo": "rss_web",
       "subtipo": "google_news",
-      "grupo_fuente": "genbeta",
-      "nivel_fuente": "medio_especializado",
-      "categoria": "software_internet",
+      "grupo_fuente": "google_news",
+      "nivel_fuente": "agregador",
+      "categoria": "tecnologia",
       "idioma_original": "es",
-      "prioridad_fuente": 4,
+      "prioridad_fuente": 3,
       "analizar": true,
       "resumir": true,
-      "titulo": "Un agricultor derriba un molino eólico de 37 toneladas instalado en sus tierras tirando con varios tractores",
-      "titulo_original": "Un agricultor derriba un molino eólico de 37 toneladas instalado en sus tierras tirando con varios tractores - Genbeta",
-      "enlace": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQN0Fkb29fZHdEWlBhVXdVXzQ4M0RPZzZieldSQUkxWmxRREhVajBEV09ERWI4eGZlclB6elpZcWNtSGJLaTZKZkRqT3BLZ2V6Q3NaeHl4b0xvRU02QkR0VnJJZklIaHJpU3VkLUFCOFFHekI3SlhiTU5tdjkyVXQ4ZHNoTnFWaWVWWkl0b0VBT3JuREN4cy1jVFp6UElHQ3lUb2ZQTk9WUDJycnkycG4wb3ZuOTYteEtfN24xREl6cWF1bGhrekHSAcsBQVVfeXFMUGhNejJPc0hlQXU3NEI0Y3JvMGw2cTZVcDNPa29mS0lqdnJ0YU9XUElzSVJXSXdvOExtNjRUQ0ltZGlRMkcyUDlLYzlGTUc2a1pJVzdrd2RTT0s3NnNzZm5BcGxtQlBoSVkxaWdTQktuN3FzTC1xbC1hc2dDRjRLbHVWaXZzT2hOTTVaWG81UV9NR2tGdlo0V2ZGZTRrQU0xU0dYeVZiT2tyYjc3NXJBU013VXItbXFWRzFIQnlBVzltNmR6WkJ6YWE0YnM?oc=5",
-      "fecha": "2026-12-13T19:01:22.000Z",
-      "resumen_corto": "Un agricultor derriba un molino eólico de 37 toneladas instalado en sus tierras tirando con varios tractores Genbeta",
-      "resumen_largo": "Un agricultor derriba un molino eólico de 37 toneladas instalado en sus tierras tirando con varios tractores Genbeta",
-      "texto_original": "Un agricultor derriba un molino eólico de 37 toneladas instalado en sus tierras tirando con varios tractores Genbeta",
+      "titulo": "Tecnología para estar cerca de lo que más importa: 12 regalos para comenzar el año conectados - EL PAÍS",
+      "titulo_original": "Tecnología para estar cerca de lo que más importa: 12 regalos para comenzar el año conectados - EL PAÍS",
+      "enlace": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVVE5UGQ0dW1IeV82RTVVVnhsSkFKZ0NqNWlDNjdnVVEyRWhqeUh5akpYZDYwUHA5YlktcHNzZmp5YXhMZ0pSR1FSaWN3cmZJMDZXMlh5a3A4eDNYMUtmeFdUTFEyTC1zNWRRZlBqRGxsRXBjUTdvblFQUUNLU0otdmlEV2F1TUlOZTZ1REFTUzNpYkx1SnhWOXNMT3RKbmc3dHVldk5NRzNuQk1SUi1DTFl3NnEyX2RHRDBKcnFKZUFDUkphRXJaNmllR3MwelE2N3NKZnhKTzUzTEE?oc=5",
+      "fecha": "2026-12-16T19:25:55.000Z",
+      "resumen_corto": "Tecnología para estar cerca de lo que más importa: 12 regalos para comenzar el año conectados EL PAÍS",
+      "resumen_largo": "Tecnología para estar cerca de lo que más importa: 12 regalos para comenzar el año conectados EL PAÍS",
+      "texto_original": "Tecnología para estar cerca de lo que más importa: 12 regalos para comenzar el año conectados EL PAÍS",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.900Z",
-        "index": 45,
+        "processed_at": "2026-12-17T00:50:07.765Z",
+        "index": 10,
         "resumen": {
           "generado": true,
           "origen": "translated"
         },
         "idioma_detectado": "es",
         "idioma_original": "es",
-        "categoria": "moviles",
-        "categorias_secundarias": [],
-        "category_scores": {
-          "moviles": 1
-        },
-        "entidades": [
-          "Genbeta"
+        "categoria": "inteligencia_artificial",
+        "categorias_secundarias": [
+          "tecnologia"
         ],
+        "category_scores": {
+          "inteligencia_artificial": 2,
+          "tecnologia": 2
+        },
+        "entidades": [],
         "cifras_detectadas": [],
         "content_type": "news",
         "clickbait": {
@@ -2747,13 +2659,13 @@
           "signals": [],
           "url_count": 0
         },
-        "calidad": 82,
-        "relevancia": 55,
-        "confiabilidad_fuente": 50,
+        "calidad": 75,
+        "relevancia": 57,
+        "confiabilidad_fuente": 53,
         "readability": {
-          "words": 64,
+          "words": 65,
           "sentences": 1,
-          "average_words_per_sentence": 64
+          "average_words_per_sentence": 65
         },
         "duplicate": {
           "detected": false,
@@ -2762,7 +2674,7 @@
           "similar_to": null
         }
       },
-      "final_score": 63.2
+      "final_score": 62.3
     },
     {
       "id": "5ededb64caf33fa4",
@@ -2786,8 +2698,8 @@
       "texto_original": "Luz, Patricia o Carlos, investigar y superar la baja visión con tecnología RTVE.es",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.867Z",
-        "index": 1,
+        "processed_at": "2026-12-17T00:50:07.765Z",
+        "index": 11,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -2836,109 +2748,46 @@
       "final_score": 62.3
     },
     {
-      "id": "b840a6e335f9bd26",
-      "fuente_id": "ia_dia",
-      "fuente_nombre": "IA al Día",
+      "id": "098c312adad2a8db",
+      "fuente_id": "google_news_es",
+      "fuente_nombre": "Google News ES",
       "tipo": "rss_web",
       "subtipo": "google_news",
-      "grupo_fuente": "ia_general",
+      "grupo_fuente": "google_news",
       "nivel_fuente": "agregador",
-      "categoria": "inteligencia_artificial",
+      "categoria": "tecnologia",
       "idioma_original": "es",
       "prioridad_fuente": 3,
       "analizar": true,
       "resumir": true,
-      "titulo": "Trump y Xi se reúnen en una cena privada para discutir “salvaguardas” para controlar la inteligencia artificial - EL PAÍS",
-      "titulo_original": "Trump y Xi se reúnen en una cena privada para discutir “salvaguardas” para controlar la inteligencia artificial - EL PAÍS",
-      "enlace": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQV1NJb05uMng2RlpYTDMxNmstTE1nVjU1YkdtbUJCOFFPZE0wR1FuQnoyc1NBR0lWOUd2WHRONG04em92di14aVVsLXBISXdsekk5SE5zbDJYQlZLemZsLW9DMEVHdWhqbVpER2J4eTlSSDRRV1hPazdqV3BINGlpOVAxbzR3NGhLeWY2SHNDZzlrc1o0NUtIcWdRU0Q4RVFiblA1QVJCNHVVbHVQSHI4eG51RjNmdE9T0gHMAUFVX3lxTE1WckkxV29ROWNoMXZtdUZCUFBTeEVtSUptczZDZ2MtQTZWZmZZcl9kZ2U2TXVLN29sWDlkd0JUTXUzcXRKZWREeGlZRE9fS0FuOEVKZ2tYZzVNUDU3dmZMRTduMHR5aGZCa3Q4elJZXzM1V3JEU0g0TkxaOWVWTGlaV2xtb2xQUHJZZzBzT3lPUW5DU0FDeDh5V1RtejN3N0o5T0N2azhZam8ydWE4cUpjb0JZX3g2dHVROHc1Ul9jeXpPQ1VTM05iM3kxcg?oc=5",
-      "fecha": "2026-12-16T01:39:33.000Z",
-      "resumen_corto": "Trump y Xi se reúnen en una cena privada para discutir “salvaguardas” para controlar la inteligencia artificial EL PAÍS",
-      "resumen_largo": "Trump y Xi se reúnen en una cena privada para discutir “salvaguardas” para controlar la inteligencia artificial EL PAÍS",
-      "texto_original": "Trump y Xi se reúnen en una cena privada para discutir “salvaguardas” para controlar la inteligencia artificial EL PAÍS",
+      "titulo": "AMB prueba una tecnología para reducir hasta el 90% los malos olores de las plantas de residuos - La Vanguardia",
+      "titulo_original": "AMB prueba una tecnología para reducir hasta el 90% los malos olores de las plantas de residuos - La Vanguardia",
+      "enlace": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxONG83aDJmRk1FbGE0NDBrbjZ3dDczT1phdzE4UFU1QXktdTZfM19NU1NPMTBEMzZFRUxOcjJ4OHQ5bERWVnhNNzFWTExORDh4cXU0TXc3elI1aWhmX3BJMEhDSGlIVjRtZi0tWGpFR2EwTE1Sa21SeEE1WGlnN0xWUnYwNlV2dWt4cU9XMjZDenhINTdZOFp5Vm90X2N6OF9kNU90TllSSUVLeWxRZWRvOVFmcFNCU2stV3h5eDRyQ2hTeHc3QzlBWFNtRXAzM182VFHSAdcBQVVfeXFMT2hZN1gtZktfdlB6cUQ3QXhmZ3BfRTY4MlZMLUNUOFZxZ1RHSlNKSEhXdFExZFJtYlFUUkp4UXlCVHRZUURaRGptc1p6Z0thV0R3aE1ZR3R1OVVyaUtrcEh0ZEJkTENOcGItdnk1VFpKaFNxenN4SWVMUzk0Rm15ZGE0TUo3aEM0R1VxdEhLNFBPbk5GelRlNDEzZW5qbnNETUtrV3FfVDNtS2lvTnBRM0o1dlNkc2xrbDhpSVFINmNtNFkyRDZNVWVaa0t1U01nSkFHZk53bDQ?oc=5",
+      "fecha": "2026-12-16T16:29:01.000Z",
+      "resumen_corto": "AMB prueba una tecnología para reducir hasta el 90% los malos olores de las plantas de residuos La Vanguardia",
+      "resumen_largo": "AMB prueba una tecnología para reducir hasta el 90% los malos olores de las plantas de residuos La Vanguardia",
+      "texto_original": "AMB prueba una tecnología para reducir hasta el 90% los malos olores de las plantas de residuos La Vanguardia",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.893Z",
-        "index": 32,
+        "processed_at": "2026-12-17T00:50:07.768Z",
+        "index": 15,
         "resumen": {
           "generado": true,
           "origen": "translated"
         },
         "idioma_detectado": "es",
         "idioma_original": "es",
-        "categoria": "inteligencia_artificial",
-        "categorias_secundarias": [],
+        "categoria": "tecnologia",
+        "categorias_secundarias": [
+          "inteligencia_artificial"
+        ],
         "category_scores": {
-          "inteligencia_artificial": 4
-        },
-        "entidades": [],
-        "cifras_detectadas": [],
-        "content_type": "news",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 75,
-        "relevancia": 57,
-        "confiabilidad_fuente": 53,
-        "readability": {
-          "words": 65,
-          "sentences": 1,
-          "average_words_per_sentence": 65
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 62.3
-    },
-    {
-      "id": "468c67501d78a600",
-      "fuente_id": "ia_dia",
-      "fuente_nombre": "IA al Día",
-      "tipo": "rss_web",
-      "subtipo": "google_news",
-      "grupo_fuente": "ia_general",
-      "nivel_fuente": "agregador",
-      "categoria": "inteligencia_artificial",
-      "idioma_original": "es",
-      "prioridad_fuente": 3,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "Fitur Experience 2027 abordará el turismo de experiencias y la inteligencia artificial - Forbes España",
-      "titulo_original": "Fitur Experience 2027 abordará el turismo de experiencias y la inteligencia artificial - Forbes España",
-      "enlace": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQckFsVXBOWjA2SGlfeVBDemdOMnJ2SDhwbUIyWFVJSklSaWdHNUxwMzNTejhUYnZHUmJXX2lobUMxdTRRS0tFWTdUdnFoVWNZdGs0bGE5QkFyMTFKMDRkZHgyaTF3dERWQ2pRUWR1dmFXNkQ1bXhWa29CeU8xU1BOOFlpVC1rSlExWHZteGt0eldlSUU2aGFnV2h2WUVZMDV2aEVSamZETzZtSjlaWU5Ec0Ixb0tSZ1pZSUpYTnJUdjlZUHc?oc=5",
-      "fecha": "2026-12-16T17:03:58.000Z",
-      "resumen_corto": "Fitur Experience 2027 abordará el turismo de experiencias y la inteligencia artificial Forbes España",
-      "resumen_largo": "Fitur Experience 2027 abordará el turismo de experiencias y la inteligencia artificial Forbes España",
-      "texto_original": "Fitur Experience 2027 abordará el turismo de experiencias y la inteligencia artificial Forbes España",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.869Z",
-        "index": 5,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "es",
-        "categoria": "inteligencia_artificial",
-        "categorias_secundarias": [],
-        "category_scores": {
-          "inteligencia_artificial": 3
+          "tecnologia": 2,
+          "inteligencia_artificial": 1
         },
         "entidades": [],
         "cifras_detectadas": [
-          "2027"
+          "90%"
         ],
         "content_type": "news",
         "clickbait": {
@@ -2956,9 +2805,9 @@
         "relevancia": 50,
         "confiabilidad_fuente": 53,
         "readability": {
-          "words": 50,
+          "words": 70,
           "sentences": 1,
-          "average_words_per_sentence": 50
+          "average_words_per_sentence": 70
         },
         "duplicate": {
           "detected": false,
@@ -2970,40 +2819,40 @@
       "final_score": 61.25
     },
     {
-      "id": "0dbb436bffb3a08e",
-      "fuente_id": "xataka_google",
-      "fuente_nombre": "Xataka",
+      "id": "59aa836fef49c0fa",
+      "fuente_id": "genbeta_google",
+      "fuente_nombre": "Genbeta",
       "tipo": "rss_web",
       "subtipo": "google_news",
-      "grupo_fuente": "xataka",
+      "grupo_fuente": "genbeta",
       "nivel_fuente": "medio_especializado",
-      "categoria": "tecnologia",
+      "categoria": "software_internet",
       "idioma_original": "es",
       "prioridad_fuente": 4,
       "analizar": true,
       "resumir": true,
-      "titulo": "\"En 20 años España tendrá veranos como los del golfo Pérsico, será imposible salir a la calle\": el meteorólogo José Miguel Viñas advierte del futuro que nos espera",
-      "titulo_original": "\"En 20 años España tendrá veranos como los del golfo Pérsico, será imposible salir a la calle\": el meteorólogo José Miguel Viñas advierte del futuro que nos espera - Xataka",
-      "enlace": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQc1F2SkNaT2ZqMVk1ZkprNTJSakFYc3BmQUVpVFRIOVB6dlp4b3hSOFFaNW1lRWdVTTJQVTJ4SDZSajVueDQxTHY4MTJCblpMWnVHVEwweVlHWlduS3J1dkctN3NEanAxU0dNZGZEdUVFaks0dFdjTFhuUzVQTXFSNTloWElsZEZURVFxNE1pTE1zWmV3ZF8yOHlmZkFvME9fOGp2SkNiWmZldk9HemVrODRvS1dsaWNSMzhLbGZXYk1RWTJzR05GSHZOdnBjQmR6RmItdHhwR2JCb0J5YldDdVh6U1hvdFRTNlNUZkZaRkxaUmk4TzVwWGl5WXNTaVdlN0NPZVc1blVyR2lkNnBuRNIBlgJBVV95cUxPUEwwdnlPM0tyMWcwX1FFcl81YlYzZnhVYmxtV09WQ3BEXzZkeDNoalgzcUcyWERTZzlpMFZ3MTgtY0xjOEx6U2dyNjVQamxYYkowb2NyeWVxbXVqMmZYTy1idkVoNzZNS0ZVaGpxWFVleFRZQk50TTduSU5UZV9FeWhEcDNkUjdLX2txVG9VSnJoR0YycW5jYXhWSDRYMlFnZkJlSlVzcEJHUUhFcjZjOWY5OUJ1cHNucjBfRnNIVUM2WkcxczJPeUNxS0pSaUQ5dzJPTm5qSkZvRUEyMHFQLWZfLVRUd3U0QTFYVzNOQ0ZTNVNIa0NsMW8tc3E2azdZYWZfbVJVeFNMRlNqbGVKLU9nQlp0QQ?oc=5",
-      "fecha": "2026-12-16T11:32:41.000Z",
-      "resumen_corto": "\"En 20 años España tendrá veranos como los del golfo Pérsico, será imposible salir a la calle\": el meteorólogo José Miguel Viñas advierte del futuro que nos espera Xataka",
-      "resumen_largo": "\"En 20 años España tendrá veranos como los del golfo Pérsico, será imposible salir a la calle\": el meteorólogo José Miguel Viñas advierte del futuro que nos espera Xataka",
-      "texto_original": "\"En 20 años España tendrá veranos como los del golfo Pérsico, será imposible salir a la calle\": el meteorólogo José Miguel Viñas advierte del futuro que nos espera Xataka",
+      "titulo": "Jesús Redondo, 111 años: «Salgo a tomar tres vinos a las 11 y siempre como a las 2 de la tarde. He sido funcionario desde los 19 años»",
+      "titulo_original": "Jesús Redondo, 111 años: «Salgo a tomar tres vinos a las 11 y siempre como a las 2 de la tarde. He sido funcionario desde los 19 años» - Genbeta",
+      "enlace": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONjNid0FGakNxeE1uN0Q3UTg5V0xqUGxfSlhRcFRYdDhaaVVYQ25wRTd0MzlSX1dPNFFILV9SbzNGTVdqS3ZLSXNkS0lDVi1UQjVvVFlvUGFBVVYydDZJZl9ZNllXZXJqUWI1c2s5VkowTWtoSmIwcmMweGk5V3BOc1dDcEs0U1ZCTHNwaXdYeUxsNnhpMFpUck1DekVlY3pTbWQ3WXdyeXE0UHI0V0ZJZUpMQl9NMElaNUJIT1lYNDFOY19ycHdtdWstcUN3STJwT2V4YdIB2gFBVV95cUxOdThzMU42YlI0blRuUGV5a3ozNHdmcW5iamNVXzNFUU1qMWxTMWZCNlcxZ2lKWFp4VldrZi1OMUFvOUJiZjFsX2U3S3IxdFcwOURqeVduNDlZYWgxSEdvQm9DY3BSLWMwYlMyRFFJTThvRlgyT19DaGpVSFNRQzR3NC1aSGtVODZUaDZHZlFrN0NfbGY1elNxQmF4Sks5VlVMZXhsVFlHMEJxdk53R2dkcXhLNzdxbWVtYU9CMVdMTzhtXzRVblRvOUZqV045WmZhaTk2VkxtejFIdw?oc=5",
+      "fecha": "2026-12-16T11:31:58.000Z",
+      "resumen_corto": "Jesús Redondo, 111 años: «Salgo a tomar tres vinos a las 11 y siempre como a las 2 de la tarde.",
+      "resumen_largo": "Jesús Redondo, 111 años: «Salgo a tomar tres vinos a las 11 y siempre como a las 2 de la tarde. He sido funcionario desde los 19 años» Genbeta",
+      "texto_original": "Jesús Redondo, 111 años: «Salgo a tomar tres vinos a las 11 y siempre como a las 2 de la tarde. He sido funcionario desde los 19 años» Genbeta",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.880Z",
-        "index": 16,
+        "processed_at": "2026-12-17T00:50:07.777Z",
+        "index": 25,
         "resumen": {
           "generado": true,
           "origen": "translated"
         },
         "idioma_detectado": "es",
         "idioma_original": "es",
-        "categoria": "tecnologia",
+        "categoria": "software_internet",
         "categorias_secundarias": [],
         "category_scores": {},
         "entidades": [
-          "Xataka"
+          "Genbeta"
         ],
         "cifras_detectadas": [],
         "content_type": "news",
@@ -3022,9 +2871,9 @@
         "relevancia": 50,
         "confiabilidad_fuente": 50,
         "readability": {
-          "words": 119,
-          "sentences": 1,
-          "average_words_per_sentence": 119
+          "words": 88,
+          "sentences": 6,
+          "average_words_per_sentence": 14.67
         },
         "duplicate": {
           "detected": false,
@@ -3036,29 +2885,29 @@
       "final_score": 61.2
     },
     {
-      "id": "67318ecaa6c74ab3",
-      "fuente_id": "ia_dia",
-      "fuente_nombre": "IA al Día",
+      "id": "b7cc8e2197aada8c",
+      "fuente_id": "google_news_es",
+      "fuente_nombre": "Google News ES",
       "tipo": "rss_web",
       "subtipo": "google_news",
-      "grupo_fuente": "ia_general",
+      "grupo_fuente": "google_news",
       "nivel_fuente": "agregador",
-      "categoria": "inteligencia_artificial",
+      "categoria": "tecnologia",
       "idioma_original": "es",
       "prioridad_fuente": 3,
       "analizar": true,
       "resumir": true,
-      "titulo": "Los bots de IA ya superan a las personas en el tráfico de internet - La Vanguardia",
-      "titulo_original": "Los bots de IA ya superan a las personas en el tráfico de internet - La Vanguardia",
-      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGxocGZGT2hYU0tSQzNkWFBucmduLXhxUTJ6ZnljajdCV3A2M29VeHZ5a3FlNUhSYzNQLWZrVEhmbGVYZ2U2SUpiTVp6ZE1MLUczYXdiOFF1WURUTnZaZlg0b1JJUkZUOEYyMmk2Q2E4YkVZQlJZTlpGR29fUW5UdE0tdVh1N3BOV3dVVDZnMXBHMWtHM2xXNDVfWVAzelXSAaQBQVVfeXFMUFNmUTNsakhRal8zZHh3UEE0VUZNM1BHaDNiVHlGOHhXeHAwN1dhTXRJQ19YMHNVVEdjaG1wZGdvN1NrZjdTaFZielNFYmItWW9qWTNBUUJfY3NocjkybUl3NUtxZEhVb1NMVnJONGhMQXVVVkdUcnVpNXZGUHFMcTNiNGZwVUJJSUpQUFRtRDJvU1I1a3VndHRxNjc1eEdUQ2dwU2Y?oc=5",
-      "fecha": "2026-12-16T18:17:18.000Z",
-      "resumen_corto": "Los bots de IA ya superan a las personas en el tráfico de internet La Vanguardia",
-      "resumen_largo": "Los bots de IA ya superan a las personas en el tráfico de internet La Vanguardia",
-      "texto_original": "Los bots de IA ya superan a las personas en el tráfico de internet La Vanguardia",
+      "titulo": "Los nueva batalla en la IA: el despliegue de agentes se acelera en España - Expansión",
+      "titulo_original": "Los nueva batalla en la IA: el despliegue de agentes se acelera en España - Expansión",
+      "enlace": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYnBTT3RiUmtyVGJDUW5rOXdGR3lpSmF3dlB1M0I0Q3MwcE5ic01iWWh2UUhGck9VQjJpQmRYSVlFUEtaRUNnZFZaZHFLdHJEMFdIWFgwcHEyNXZHM2pEd3JRbDJZbW04UWdMRjFlZjBxZGQ4cC1IQVd5NW56ZHNzZVlZRVdwVVJGQW5maHRyWVdXRVF4Ty1ORE9nR1FNQXMtUDdEXzV30gGmAUFVX3lxTE0zcU5lSWdjV3R3RDNGczF1RW9sMUhLZnNmakJYbHlNbi00clZTX2lLZ0pQQlR2ZDJTYTdDZFh2bG5mc0tuOENiellKdGRuVDl6cm1ZWDdIcGtiV2FCS1Y3NS1NNGE2dnhfOHlmMVptNFplc0s1SFhid3FGcFhVdlZ2RHIyX19odlU4VmJJZXRKZEstcHJUcWkxbmtGUDFIYXFKdmswb2c?oc=5",
+      "fecha": "2026-12-16T23:36:00.000Z",
+      "resumen_corto": "Los nueva batalla en la IA: el despliegue de agentes se acelera en España Expansión",
+      "resumen_largo": "Los nueva batalla en la IA: el despliegue de agentes se acelera en España Expansión",
+      "texto_original": "Los nueva batalla en la IA: el despliegue de agentes se acelera en España Expansión",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.868Z",
-        "index": 2,
+        "processed_at": "2026-12-17T00:50:07.754Z",
+        "index": 0,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -3067,11 +2916,11 @@
         "idioma_original": "es",
         "categoria": "inteligencia_artificial",
         "categorias_secundarias": [
-          "software_internet"
+          "vehiculos_energia"
         ],
         "category_scores": {
           "inteligencia_artificial": 1,
-          "software_internet": 1
+          "vehiculos_energia": 1
         },
         "entidades": [],
         "cifras_detectadas": [],
@@ -3094,6 +2943,138 @@
           "words": 40,
           "sentences": 1,
           "average_words_per_sentence": 40
+        },
+        "duplicate": {
+          "detected": false,
+          "type": null,
+          "similarity": 0,
+          "similar_to": null
+        }
+      },
+      "final_score": 59.5
+    },
+    {
+      "id": "627e2c75e9b8cbc8",
+      "fuente_id": "ia_dia",
+      "fuente_nombre": "IA al Día",
+      "tipo": "rss_web",
+      "subtipo": "google_news",
+      "grupo_fuente": "ia_general",
+      "nivel_fuente": "agregador",
+      "categoria": "inteligencia_artificial",
+      "idioma_original": "es",
+      "prioridad_fuente": 3,
+      "analizar": true,
+      "resumir": true,
+      "titulo": "Luces y sombras de la inteligencia artificial - El Mundo",
+      "titulo_original": "Luces y sombras de la inteligencia artificial - El Mundo",
+      "enlace": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNmxJaU9fb1JTUFZDakhuSE1yQXJLQnNkdVV3RHl1TEZlUjVPUlB3RjBWdXVkbGsxXzVmeUE4YjVmQ1c4c2hpc0IxTVBCaElsTXZNdFNsNXRZN19pSWpPSDV5a3NnWWJlc01JMDRXem04YUlEcUlvcDBrckxqeTZ6Q1VFT19DMGRN0gGIAUFVX3lxTE43S2lJVzZwNUlPUUk4b1ZJWlJRdEh2YU9WbHp5bURZY0RDdWhiRmNTUnNOVDM4SmRVanpIWUhuY2gyamg5WEJwZTZsZnNXZF9Dd2hPbG5ZdU1kcEg5Y1BtM1IweUR2bkNsLWhMZW1hOEJTNmtEWk8zMjZtX3BMTjNjTG1RTnQ5OW4?oc=5",
+      "fecha": "2026-12-16T23:01:00.000Z",
+      "resumen_corto": "Luces y sombras de la inteligencia artificial El Mundo",
+      "resumen_largo": "Luces y sombras de la inteligencia artificial El Mundo",
+      "texto_original": "Luces y sombras de la inteligencia artificial El Mundo",
+      "analisis": {
+        "version": 2,
+        "processed_at": "2026-12-17T00:50:07.759Z",
+        "index": 2,
+        "resumen": {
+          "generado": true,
+          "origen": "translated"
+        },
+        "idioma_detectado": "es",
+        "idioma_original": "es",
+        "categoria": "inteligencia_artificial",
+        "categorias_secundarias": [],
+        "category_scores": {
+          "inteligencia_artificial": 3
+        },
+        "entidades": [],
+        "cifras_detectadas": [],
+        "content_type": "news",
+        "clickbait": {
+          "detected": false,
+          "score": 0,
+          "signals": []
+        },
+        "spam": {
+          "detected": false,
+          "score": 0,
+          "signals": [],
+          "url_count": 0
+        },
+        "calidad": 75,
+        "relevancia": 50,
+        "confiabilidad_fuente": 53,
+        "readability": {
+          "words": 25,
+          "sentences": 1,
+          "average_words_per_sentence": 25
+        },
+        "duplicate": {
+          "detected": false,
+          "type": null,
+          "similarity": 0,
+          "similar_to": null
+        }
+      },
+      "final_score": 59.5
+    },
+    {
+      "id": "4c7271137422d406",
+      "fuente_id": "ia_dia",
+      "fuente_nombre": "IA al Día",
+      "tipo": "rss_web",
+      "subtipo": "google_news",
+      "grupo_fuente": "ia_general",
+      "nivel_fuente": "agregador",
+      "categoria": "inteligencia_artificial",
+      "idioma_original": "es",
+      "prioridad_fuente": 3,
+      "analizar": true,
+      "resumir": true,
+      "titulo": "Pablo Alborán alerta del peligro de la inteligencia artificial para la música: \"Poco se habla del peligro que se viene\" - MARCA",
+      "titulo_original": "Pablo Alborán alerta del peligro de la inteligencia artificial para la música: \"Poco se habla del peligro que se viene\" - MARCA",
+      "enlace": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSHVPUlF0c0NfdmpUaXQ5bFZwaUJ3SWFHNGNCR0J2WHppVzJSWHhVVEU5UGZDX005NlF2MWJVS29aMDg0SndoWkM5ZUJ3QUdxMkJUcnFVNHUteGdoX0xSXzRyNF8yMS1NbjREOXVyRXRvdEZOcUY5S3p2NXJLNElzTnBVMlJsRGtBOThHaEhzWjVtd0tONERtMHNWTG1VdkRqRW1JRFpjV1ozUHU0b1kzQTkyay1Eb2J4T1NHczFxUFlWYmhFTjZUdGtMS2tsQ1UzcEZ4WFIyZ9IB1wFBVV95cUxPX1NJV09XUHVCMXlxal84a01MYkwwM255Vk0wRzF5LXpJWHVwQU5wTmpSRnkwQk1mdGctUy1uSkFxRnJxN1VGV243SS1xWmRJS3gyQjRUdWlPWTBsNFRtRUctVmtSR3hlVGxPek55d0k1aS1XYjhQNWpNa3cwWUFhS2U5MlhwdHJvN0V4TWZoYzZuQTg5RUFwTU5SblNOa0xoRnNfNENmX3BPQ3BQcjg0b0M4eFNiTVdLc2JMSzhNTFQzY2xGdG9nNFVMeFdJTTdRMng3bXJFWQ?oc=5",
+      "fecha": "2026-12-16T22:43:50.000Z",
+      "resumen_corto": "Pablo Alborán alerta del peligro de la inteligencia artificial para la música: \"Poco se habla del peligro que se viene\" MARCA",
+      "resumen_largo": "Pablo Alborán alerta del peligro de la inteligencia artificial para la música: \"Poco se habla del peligro que se viene\" MARCA",
+      "texto_original": "Pablo Alborán alerta del peligro de la inteligencia artificial para la música: \"Poco se habla del peligro que se viene\" MARCA",
+      "analisis": {
+        "version": 2,
+        "processed_at": "2026-12-17T00:50:07.760Z",
+        "index": 3,
+        "resumen": {
+          "generado": true,
+          "origen": "translated"
+        },
+        "idioma_detectado": "es",
+        "idioma_original": "es",
+        "categoria": "inteligencia_artificial",
+        "categorias_secundarias": [],
+        "category_scores": {
+          "inteligencia_artificial": 3
+        },
+        "entidades": [],
+        "cifras_detectadas": [],
+        "content_type": "news",
+        "clickbait": {
+          "detected": false,
+          "score": 0,
+          "signals": []
+        },
+        "spam": {
+          "detected": false,
+          "score": 0,
+          "signals": [],
+          "url_count": 0
+        },
+        "calidad": 75,
+        "relevancia": 50,
+        "confiabilidad_fuente": 53,
+        "readability": {
+          "words": 80,
+          "sentences": 1,
+          "average_words_per_sentence": 80
         },
         "duplicate": {
           "detected": false,
@@ -3126,212 +3107,8 @@
       "texto_original": "Tecnología y ventajas fiscales impulsan el despegue areoespacial en Canarias El Periódico",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.868Z",
-        "index": 3,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "es",
-        "categoria": "tecnologia",
-        "categorias_secundarias": [
-          "inteligencia_artificial"
-        ],
-        "category_scores": {
-          "tecnologia": 2,
-          "inteligencia_artificial": 1
-        },
-        "entidades": [],
-        "cifras_detectadas": [],
-        "content_type": "news",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 75,
-        "relevancia": 50,
-        "confiabilidad_fuente": 53,
-        "readability": {
-          "words": 40,
-          "sentences": 1,
-          "average_words_per_sentence": 40
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 59.5
-    },
-    {
-      "id": "db8795cff7574ec9",
-      "fuente_id": "ia_dia",
-      "fuente_nombre": "IA al Día",
-      "tipo": "rss_web",
-      "subtipo": "google_news",
-      "grupo_fuente": "ia_general",
-      "nivel_fuente": "agregador",
-      "categoria": "inteligencia_artificial",
-      "idioma_original": "es",
-      "prioridad_fuente": 3,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "Trump dice a los líderes mundiales reunidos en el G-20 que EEUU rechaza la \"sobrerregulación\" de la Inteligencia Artificial - El Mundo",
-      "titulo_original": "Trump dice a los líderes mundiales reunidos en el G-20 que EEUU rechaza la \"sobrerregulación\" de la Inteligencia Artificial - El Mundo",
-      "enlace": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdUd6VmJkSFU1V085MGIwYnp1WmZLaHJpcXpLV2cxaVMwWk91TkJDQk1DZVJ5WFVLcU9ITEExU25FcWdmdDZKRFN0Yk04b2g4UGVURGQwWkRoRXh6NnJJUU1WZDdYZGptQWtfSU1BYVBYVFRhRHoxdWZic2JHX3M3UWozc9IBgwFBVV95cUxOTWJqYUxjY0pwOHVIdWlBcFN2bTdjWEVYaU9lOEUtUktzTGJqbzBjWG5ma3N3WU91cG93QjhVUTFaQkYyMWJxaUFwSFJvQzVjQk5rcWRpLXhheUNuU1p4NXVsLUxSOENINzc0WVFxa2VhQURKV2hOcEdyamRiVDhiTU03aw?oc=5",
-      "fecha": "2026-12-16T07:10:14.000Z",
-      "resumen_corto": "Trump dice a los líderes mundiales reunidos en el G-20 que EEUU rechaza la \"sobrerregulación\" de la Inteligencia Artificial El Mundo",
-      "resumen_largo": "Trump dice a los líderes mundiales reunidos en el G-20 que EEUU rechaza la \"sobrerregulación\" de la Inteligencia Artificial El Mundo",
-      "texto_original": "Trump dice a los líderes mundiales reunidos en el G-20 que EEUU rechaza la \"sobrerregulación\" de la Inteligencia Artificial El Mundo",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.885Z",
-        "index": 24,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "es",
-        "categoria": "inteligencia_artificial",
-        "categorias_secundarias": [],
-        "category_scores": {
-          "inteligencia_artificial": 3
-        },
-        "entidades": [],
-        "cifras_detectadas": [],
-        "content_type": "news",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 75,
-        "relevancia": 50,
-        "confiabilidad_fuente": 53,
-        "readability": {
-          "words": 65,
-          "sentences": 1,
-          "average_words_per_sentence": 65
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 59.5
-    },
-    {
-      "id": "3ae314c7ffaa951a",
-      "fuente_id": "google_news_es",
-      "fuente_nombre": "Google News ES",
-      "tipo": "rss_web",
-      "subtipo": "google_news",
-      "grupo_fuente": "google_news",
-      "nivel_fuente": "agregador",
-      "categoria": "tecnologia",
-      "idioma_original": "es",
-      "prioridad_fuente": 3,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "La era del anonimato en internet ha terminado - La Vanguardia",
-      "titulo_original": "La era del anonimato en internet ha terminado - La Vanguardia",
-      "enlace": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMDhUcTR6Q3BjamRzYi1hTjdseTYtSWF3RUhJa0JTU1JWUHRRekNGSmQ4V3d4Q0l5alYwSW5La2MxVUFQSS1rOENyYWllcm16dDVUclpSTjRRNFRVdWd1TGkyQUxrME0xZXFmUmkzcTU4c0Q4ekdyaUpJOTlvRzNRbmFWZnBOWlRSLU9MOHNGeWo4cndjNG9DQjZCNTNmanPSAaQBQVVfeXFMUDVSdlEwTVY4NTRlRlNicVNzbW1CbUY5QkRxT05QWnlVSGNSTVdORHQtZWhXNm12MlQ4SW9wanllVFJKUjQzVldNeTJhbThockEwamU5eGFSY0plYi1uVHhDdWk5a1FodHRlczRUdVpCRUU4dmdEbVoteERtZjJ1RFdjR0QzcEQtdDcwazg1U0dMUW5IeElsSDlXX1Q0MmZTZlh3b0s?oc=5",
-      "fecha": "2026-12-16T05:00:00.000Z",
-      "resumen_corto": "La era del anonimato en internet ha terminado La Vanguardia",
-      "resumen_largo": "La era del anonimato en internet ha terminado La Vanguardia",
-      "texto_original": "La era del anonimato en internet ha terminado La Vanguardia",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.891Z",
-        "index": 30,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "es",
-        "categoria": "inteligencia_artificial",
-        "categorias_secundarias": [
-          "software_internet"
-        ],
-        "category_scores": {
-          "inteligencia_artificial": 1,
-          "software_internet": 1
-        },
-        "entidades": [],
-        "cifras_detectadas": [],
-        "content_type": "news",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 75,
-        "relevancia": 50,
-        "confiabilidad_fuente": 53,
-        "readability": {
-          "words": 30,
-          "sentences": 1,
-          "average_words_per_sentence": 30
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 59.5
-    },
-    {
-      "id": "c29f175aaaf0c4f3",
-      "fuente_id": "google_news_es",
-      "fuente_nombre": "Google News ES",
-      "tipo": "rss_web",
-      "subtipo": "google_news",
-      "grupo_fuente": "google_news",
-      "nivel_fuente": "agregador",
-      "categoria": "tecnologia",
-      "idioma_original": "es",
-      "prioridad_fuente": 3,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "EF Polymer: tecnología para ahorrar agua en los cultivos - Expansión",
-      "titulo_original": "EF Polymer: tecnología para ahorrar agua en los cultivos - Expansión",
-      "enlace": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVG04Z29UZDhsWTM2a0lyQ0NybzBDTEI4T00xTWVBRWVELWZBUE1aTDBjMG9jeGUyalFoX203bGs4ckdhOWlzNkFiR2xYZFk3OWV1RWNtWE9zTlhzc0RRY01HVWNnYVhfMVhVSVFJUUszWEVtWlVCWk4tYkNwZ2p0TnYwZWFMekFlQUZXY0pTdzZSNFJBdUIxRWF3R2pZMkJxYmfSAaIBQVVfeXFMTjF2a3ppMk8yVGd0bE5ycmpRVGxHcE82Rjg0TGRmR0NKOGtRVVQ5QWpYZDF6SmYzWldFQXpCbVZQbTJGNXZiSGY0UlZtSGc2N3VtbzB4aU4yU0RBRGQ1alpKSlQ5UHhHY1hvTDN4RUlzYkE2OGkySDNMVGRFcUVFN0NMcUVTT1dCcmRWUk1XR2lQQmtRb1VGQ0x0RENjdGF0WXhn?oc=5",
-      "fecha": "2026-12-16T00:54:12.000Z",
-      "resumen_corto": "EF Polymer: tecnología para ahorrar agua en los cultivos Expansión",
-      "resumen_largo": "EF Polymer: tecnología para ahorrar agua en los cultivos Expansión",
-      "texto_original": "EF Polymer: tecnología para ahorrar agua en los cultivos Expansión",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.893Z",
-        "index": 33,
+        "processed_at": "2026-12-17T00:50:07.768Z",
+        "index": 14,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -3399,8 +3176,8 @@
       "texto_original": "Huawei could pack the Nova 17 SE with a 10000mAh battery, making it the first Huawei phone to use this capacity. Weibo tipster FixedFocusDigital has revealed that the Huawei Nova 17 series will debut in January 2027, including three models: Nova 17 SE, standard, and a wide-screen phone. Introducing a large-battery phone has become an […] The post The Nova 17 SE to pack the largest battery in any Huawei phone appeared first on Huawei Central .",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.889Z",
-        "index": 28,
+        "processed_at": "2026-12-17T00:50:07.786Z",
+        "index": 34,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -3461,6 +3238,146 @@
       "final_score": 58.05
     },
     {
+      "id": "ff12204214d852d3",
+      "fuente_id": "resumen_militar",
+      "fuente_nombre": "El Resumen Militar",
+      "tipo": "telegram",
+      "subtipo": "canal_telegram",
+      "grupo_fuente": "telegram_militar",
+      "nivel_fuente": "telegram",
+      "categoria": "militar",
+      "idioma_original": "es",
+      "prioridad_fuente": 3,
+      "analizar": true,
+      "resumir": true,
+      "titulo": "🇫🇷 🇺🇦 The Narcoführer has shared some of his stash with macron it seems For every Ukrainian soldier killed on the front line, six or even seven Russian soldiers are killed. And yet Russia is making no progress and is",
+      "titulo_original": "🇫🇷 🇺🇦 The Narcoführer has shared some of his stash with macron it seems For every Ukrainian soldier killed on the front line, six or even seven Russian soldiers are killed. And yet Russia is making no progress and is",
+      "enlace": "https://t.me/elresumenmilitar/105300",
+      "fecha": "2026-12-16T14:12:41.000Z",
+      "resumen_corto": "🇫🇷 🇺🇦 The Narcoführer has shared some of his stash with macron it seems For every Ukrainian soldier killed on the front line, six or even seven Russian soldiers are killed.",
+      "resumen_largo": "🇫🇷 🇺🇦 The Narcoführer has shared some of his stash with macron it seems For every Ukrainian soldier killed on the front line, six or even seven Russian soldiers are killed. And yet Russia is making no progress and is even retreating.",
+      "texto_original": "🇫🇷 🇺🇦 The Narcoführer has shared some of his stash with macron it seems For every Ukrainian soldier killed on the front line, six or even seven Russian soldiers are killed. And yet Russia is making no progress and is even retreating. 🔴 @DDGeopoliticsThe",
+      "analisis": {
+        "version": 2,
+        "processed_at": "2026-12-17T00:50:07.772Z",
+        "index": 19,
+        "resumen": {
+          "generado": true,
+          "origen": "translated"
+        },
+        "idioma_detectado": "en",
+        "idioma_original": "es",
+        "categoria": "inteligencia_artificial",
+        "categorias_secundarias": [
+          "vehiculos_energia",
+          "actualidad"
+        ],
+        "category_scores": {
+          "inteligencia_artificial": 2,
+          "vehiculos_energia": 1,
+          "actualidad": 1
+        },
+        "entidades": [],
+        "cifras_detectadas": [],
+        "content_type": "news",
+        "clickbait": {
+          "detected": false,
+          "score": 0,
+          "signals": []
+        },
+        "spam": {
+          "detected": false,
+          "score": 0,
+          "signals": [],
+          "url_count": 0
+        },
+        "calidad": 60,
+        "relevancia": 57,
+        "confiabilidad_fuente": 45,
+        "readability": {
+          "words": 154,
+          "sentences": 8,
+          "average_words_per_sentence": 19.25
+        },
+        "duplicate": {
+          "detected": false,
+          "type": null,
+          "similarity": 0,
+          "similar_to": null
+        }
+      },
+      "final_score": 55.05
+    },
+    {
+      "id": "af74a274831db199",
+      "fuente_id": "resumen_militar",
+      "fuente_nombre": "El Resumen Militar",
+      "tipo": "telegram",
+      "subtipo": "canal_telegram",
+      "grupo_fuente": "telegram_militar",
+      "nivel_fuente": "telegram",
+      "categoria": "militar",
+      "idioma_original": "es",
+      "prioridad_fuente": 3,
+      "analizar": true,
+      "resumir": true,
+      "titulo": "🇫🇷 🇺🇦 French President Macron: Those who call for Ukraine’s capitulation cannot receive the support of Europeans. We cannot say that anyone in the Kremlin today is ready for peace and wants peace. 🔴 @DDGeopolitics",
+      "titulo_original": "🇫🇷 🇺🇦 French President Macron: Those who call for Ukraine’s capitulation cannot receive the support of Europeans. We cannot say that anyone in the Kremlin today is ready for peace and wants peace. 🔴 @DDGeopolitics",
+      "enlace": "https://t.me/elresumenmilitar/105301",
+      "fecha": "2026-12-16T14:12:43.000Z",
+      "resumen_corto": "🇫🇷 🇺🇦 French President Macron: Those who call for Ukraine’s capitulation cannot receive the support of Europeans.",
+      "resumen_largo": "🇫🇷 🇺🇦 French President Macron: Those who call for Ukraine’s capitulation cannot receive the support of Europeans. We cannot say that anyone in the Kremlin today is ready for peace and wants peace.",
+      "texto_original": "🇫🇷 🇺🇦 French President Macron: Those who call for Ukraine’s capitulation cannot receive the support of Europeans. We cannot say that anyone in the Kremlin today is ready for peace and wants peace. 🔴 @DDGeopolitics",
+      "analisis": {
+        "version": 2,
+        "processed_at": "2026-12-17T00:50:07.771Z",
+        "index": 18,
+        "resumen": {
+          "generado": true,
+          "origen": "translated"
+        },
+        "idioma_detectado": "en",
+        "idioma_original": "es",
+        "categoria": "actualidad",
+        "categorias_secundarias": [
+          "inteligencia_artificial"
+        ],
+        "category_scores": {
+          "actualidad": 2,
+          "inteligencia_artificial": 1
+        },
+        "entidades": [],
+        "cifras_detectadas": [],
+        "content_type": "news",
+        "clickbait": {
+          "detected": false,
+          "score": 0,
+          "signals": []
+        },
+        "spam": {
+          "detected": false,
+          "score": 0,
+          "signals": [],
+          "url_count": 0
+        },
+        "calidad": 60,
+        "relevancia": 50,
+        "confiabilidad_fuente": 45,
+        "readability": {
+          "words": 125,
+          "sentences": 10,
+          "average_words_per_sentence": 12.5
+        },
+        "duplicate": {
+          "detected": false,
+          "type": null,
+          "similarity": 0,
+          "similar_to": null
+        }
+      },
+      "final_score": 52.25
+    },
+    {
       "id": "1f5f74ea7ef862a4",
       "fuente_id": "resumen_militar",
       "fuente_nombre": "El Resumen Militar",
@@ -3482,8 +3399,8 @@
       "texto_original": "💬 Танки M1A2T «Абрамс» впервые отстрелялись на учениях в Тайване 💬 ​584-я общевойсковая бригада сухопутных войск Тайваня впервые задействовала американские танки M1A2T в совместных учениях с боевыми стрельбами Lien Yung на полигоне в Хэнчуне. ​16 декабря, 20 танков M1A2T выполнили дневные стрельбы, выпустив 76 снарядов калибра 120 мм. Отрабатывалось взаимодействие бронетехники с другими родами войск — артиллерией, авиацией и БМП/БТР — при имитации наступления и отражения десанта. Последняя партия из 28 танков M1A2T поступила на остров в апреле 2026 года. Довести весь парк из 108 машин до полной оперативной готовности планируют ко второму кварталу 2027 года. ​ Но вот, что тут интересно Вашингтон не передал Тайваню полный пакет американской системы боевого управления, поэтому танки завязывают на собственные командные контуры и связи. На фоне регулярной активности НОАК вокруг острова эти стрельбы — скорее обкатка новой техники в связке с войсками, чем готовый «щит» здесь и сейчас. ❗️ Но наше мнение такое, если Тайвань выкатит свои танки на песок — там они и сгорят из-за поражения баражирующими боеприпасами и дронами. 🤙 Архангел Спецназа ! ❗️ 🤙 Если не грузит видео - смотрите у нас в MAX",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.875Z",
-        "index": 10,
+        "processed_at": "2026-12-17T00:50:07.774Z",
+        "index": 21,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -3549,8 +3466,8 @@
       "texto_original": "16.12.26 Волчанск - Хрипуны Позиционные боевые действия в Харьковской зоне безопасности. Передовая позиция ВС РФ в Харьковской области подверглась обстрелу со стороны ВСУ. ВС РФ продолжают удерживать позиции на рубеже южнее Хрипунов. Уточнение зоны контроля ВС РФ. 0:07 50.31146,37.31677 На карте Источник 21+ Геопривязка #ru #add",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.875Z",
-        "index": 11,
+        "processed_at": "2026-12-17T00:50:07.774Z",
+        "index": 22,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -3595,72 +3512,6 @@
       "final_score": 52
     },
     {
-      "id": "d148ba93514db515",
-      "fuente_id": "resumen_militar",
-      "fuente_nombre": "El Resumen Militar",
-      "tipo": "telegram",
-      "subtipo": "canal_telegram",
-      "grupo_fuente": "telegram_militar",
-      "nivel_fuente": "telegram",
-      "categoria": "militar",
-      "idioma_original": "es",
-      "prioridad_fuente": 3,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "🇷🇺 🇺🇦 Минобороны России подтвердило состоявшийся акт обмена военнопленными по формуле 502 на 502 \"После оказания необходимой психологической и медицинской помощи российские военнослужащие будут доставлены в Российску",
-      "titulo_original": "🇷🇺 🇺🇦 Минобороны России подтвердило состоявшийся акт обмена военнопленными по формуле 502 на 502 \"После оказания необходимой психологической и медицинской помощи российские военнослужащие будут доставлены в Российску",
-      "enlace": "https://t.me/elresumenmilitar/105295",
-      "fecha": "2026-12-16T13:03:40.000Z",
-      "resumen_corto": "Всего за 15 и 16 декабря 2026 года с подконтрольной киевскому режиму территории возвращены 1 002 российских военнослужащих.\" ,— говорится в заявлении Минобороны.",
-      "resumen_largo": "🇷🇺 🇺🇦 Минобороны России подтвердило состоявшийся акт обмена военнопленными по формуле 502 на 502 \"После оказания необходимой психологической и медицинской помощи российские военнослужащие будут доставлены в Российскую Федерацию для прохождения дальнейшего лечения и реабилитации в медицинских учреждениях Минобороны России. Всего за 15 и 16 декабря 2026 года с подконтрольной киевскому режиму территории возвращены 1 002 российских военнослужащих.\" ,— говорится в заявлении Минобороны. Подписаться на канал | Наш МАКС",
-      "texto_original": "🇷🇺 🇺🇦 Минобороны России подтвердило состоявшийся акт обмена военнопленными по формуле 502 на 502 \"После оказания необходимой психологической и медицинской помощи российские военнослужащие будут доставлены в Российскую Федерацию для прохождения дальнейшего лечения и реабилитации в медицинских учреждениях Минобороны России. Всего за 15 и 16 декабря 2026 года с подконтрольной киевскому режиму территории возвращены 1 002 российских военнослужащих.\" ,— говорится в заявлении Минобороны. Подписаться на канал | Наш МАКС",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.877Z",
-        "index": 13,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "es",
-        "categoria": "militar",
-        "categorias_secundarias": [],
-        "category_scores": {},
-        "entidades": [],
-        "cifras_detectadas": [
-          "2026"
-        ],
-        "content_type": "news",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 65,
-        "relevancia": 45,
-        "confiabilidad_fuente": 45,
-        "readability": {
-          "words": 157,
-          "sentences": 9,
-          "average_words_per_sentence": 17.44
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 52
-    },
-    {
       "id": "3b2b1e84439157f3",
       "fuente_id": "resumen_militar",
       "fuente_nombre": "El Resumen Militar",
@@ -3682,8 +3533,8 @@
       "texto_original": "🇺🇦 Расстрел ТЦКшников и полицаев в Днепропетровской области. Украинские ресурсы пишут про 67-летнего Валерия Крамаренко, который на протяжении несколько дней расстреливал полицаев и тцшников. 13 декабря он ликвидировал ТЦКшника, на следующий день он уже расстрелял полицая и ранил еще одного. Тогда же он приехал к отделению и открыл огонь по машинам, убрав еще одного полицая. И только сегодня его штурмовали дома, где убили. Сам Крамаренко при этом мог быть членом \"Правого Сектора\", что запрещен на территории РФ. Подписаться на канал | наш МАХ",
       "analisis": {
         "version": 2,
-        "processed_at": "2026-12-16T18:45:58.873Z",
-        "index": 9,
+        "processed_at": "2026-12-17T00:50:07.773Z",
+        "index": 20,
         "resumen": {
           "generado": true,
           "origen": "translated"
@@ -3723,90 +3574,26 @@
         }
       },
       "final_score": 50.25
-    },
-    {
-      "id": "86177c5fd32c3601",
-      "fuente_id": "resumen_militar",
-      "fuente_nombre": "El Resumen Militar",
-      "tipo": "telegram",
-      "subtipo": "canal_telegram",
-      "grupo_fuente": "telegram_militar",
-      "nivel_fuente": "telegram",
-      "categoria": "militar",
-      "idioma_original": "es",
-      "prioridad_fuente": 3,
-      "analizar": true,
-      "resumir": true,
-      "titulo": "‼️ 🇺🇸 🇷🇺 Рубио назвал беседы с Лавровым «непринуждёнными и светскими» ▪️ Госсекретарь США Марко Рубио прокомментировал общение с министром иностранных дел России Сергеем Лавровым на полях саммита G20. ➖ «Я — госсекре",
-      "titulo_original": "‼️ 🇺🇸 🇷🇺 Рубио назвал беседы с Лавровым «непринуждёнными и светскими» ▪️ Госсекретарь США Марко Рубио прокомментировал общение с министром иностранных дел России Сергеем Лавровым на полях саммита G20. ➖ «Я — госсекре",
-      "enlace": "https://t.me/elresumenmilitar/105296",
-      "fecha": "2026-12-16T13:03:56.000Z",
-      "resumen_corto": "‼️ 🇺🇸 🇷🇺 Рубио назвал беседы с Лавровым «непринуждёнными и светскими» ▪️ Госсекретарь США Марко Рубио прокомментировал общение с министром иностранных дел России Сергеем Лавровым на полях саммита G20.",
-      "resumen_largo": "‼️ 🇺🇸 🇷🇺 Рубио назвал беседы с Лавровым «непринуждёнными и светскими» ▪️ Госсекретарь США Марко Рубио прокомментировал общение с министром иностранных дел России Сергеем Лавровым на полях саммита G20. ➖ «Я — госсекретарь США, поэтому, если у нас есть возможность пообщаться с приглашёнными иностранными лидерами, мы ею пользуемся». ▪️ При этом Рубио отказался раскрывать содержание состоявшихся бесед, подчеркнув, что их характер соответствовал формату мероприятия.",
-      "texto_original": "‼️ 🇺🇸 🇷🇺 Рубио назвал беседы с Лавровым «непринуждёнными и светскими» ▪️ Госсекретарь США Марко Рубио прокомментировал общение с министром иностранных дел России Сергеем Лавровым на полях саммита G20. ➖ «Я — госсекретарь США, поэтому, если у нас есть возможность пообщаться с приглашёнными иностранными лидерами, мы ею пользуемся». ▪️ При этом Рубио отказался раскрывать содержание состоявшихся бесед, подчеркнув, что их характер соответствовал формату мероприятия. ⚠️ Подписаться на RV: MAX | t.me/RVvoenkor",
-      "analisis": {
-        "version": 2,
-        "processed_at": "2026-12-16T18:45:58.876Z",
-        "index": 12,
-        "resumen": {
-          "generado": true,
-          "origen": "translated"
-        },
-        "idioma_detectado": "es",
-        "idioma_original": "es",
-        "categoria": "militar",
-        "categorias_secundarias": [],
-        "category_scores": {},
-        "entidades": [],
-        "cifras_detectadas": [],
-        "content_type": "news",
-        "clickbait": {
-          "detected": false,
-          "score": 0,
-          "signals": []
-        },
-        "spam": {
-          "detected": false,
-          "score": 0,
-          "signals": [],
-          "url_count": 0
-        },
-        "calidad": 60,
-        "relevancia": 45,
-        "confiabilidad_fuente": 45,
-        "readability": {
-          "words": 162,
-          "sentences": 11,
-          "average_words_per_sentence": 14.73
-        },
-        "duplicate": {
-          "detected": false,
-          "type": null,
-          "similarity": 0,
-          "similar_to": null
-        }
-      },
-      "final_score": 50.25
     }
   ],
-  "analyzed_at": "2026-12-16T18:45:58.902Z",
+  "analyzed_at": "2026-12-17T00:50:07.791Z",
   "analysis_stats": {
-    "input_items": 52,
-    "valid_items": 52,
+    "input_items": 49,
+    "valid_items": 49,
     "rejected_items": 0,
     "duplicate_items": 0,
     "clickbait_items": 1,
     "spam_items": 0,
-    "summaries_generated": 52,
-    "average_quality": 82,
+    "summaries_generated": 49,
+    "average_quality": 81,
     "average_relevance": 60
   },
   "validation": {
     "version": "1.1",
-    "executed_at": "2026-12-16T18:45:59.046Z",
-    "original_items": 52,
+    "executed_at": "2026-12-17T00:50:07.928Z",
+    "original_items": 49,
     "rejected_items": 0,
-    "final_items": 52,
+    "final_items": 49,
     "limit": 60,
     "status": "ok"
   }
